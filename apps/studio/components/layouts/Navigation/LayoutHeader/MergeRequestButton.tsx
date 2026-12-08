@@ -1,6 +1,5 @@
 import { useQuery } from '@tanstack/react-query'
 import { useNavigate } from '@tanstack/react-router'
-import { useParams } from 'common'
 import { GitMergeIcon } from 'lucide-react'
 import { toast } from 'sonner'
 
@@ -8,12 +7,13 @@ import { ButtonTooltip } from '@/components/ui/ButtonTooltip'
 import { useBranchUpdateMutation } from '@/data/branches/branch-update-mutation'
 import { branchesQueryOptions } from '@/data/branches/branches-query'
 import { useBranchGrant } from '@/hooks/branches/useBranchGrant'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useSelectedProjectQuery } from '@/hooks/misc/useSelectedProject'
 import { useGrant } from '@/lib/grants'
 import { useTrack } from '@/lib/telemetry/track'
 
 export const MergeRequestButton = () => {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const navigate = useNavigate()
   const { data: projectDetails } = useSelectedProjectQuery()
   const track = useTrack()

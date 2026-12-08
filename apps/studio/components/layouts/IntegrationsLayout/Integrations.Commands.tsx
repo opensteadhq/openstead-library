@@ -1,4 +1,3 @@
-import { useParams } from 'common'
 import type { CommandOptions } from 'ui-patterns/CommandMenu'
 import { useRegisterCommands } from 'ui-patterns/CommandMenu'
 
@@ -8,11 +7,11 @@ import {
   IntegrationDefinition,
   INTEGRATIONS,
 } from '@/components/interfaces/Integrations/Landing/Integrations.constants'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useIsFeatureEnabled } from '@/hooks/misc/useIsFeatureEnabled'
 
 export function useIntegrationsGotoCommands(options?: CommandOptions) {
-  let { ref } = useParams()
-  ref ||= '_'
+  const ref = useOptionalProjectRef() || '_'
 
   const { integrationsWrappers } = useIsFeatureEnabled(['integrations:wrappers'])
 

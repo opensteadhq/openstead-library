@@ -3,7 +3,6 @@ import { acceptUntrustedSql, safeSql, untrustedSql } from '@supabase/pg-meta'
 import { useQueryClient } from '@tanstack/react-query'
 import { useNavigate } from '@tanstack/react-router'
 import { useDebounce } from '@uidotdev/usehooks'
-import { useParams } from 'common'
 import {
   AlertCircleIcon,
   BookIcon,
@@ -61,6 +60,7 @@ import type { Snippet } from '@/data/content/sql-folders-query'
 import { unguarded } from '@/data/fetchers'
 import { useExecuteSqlMutation } from '@/data/sql/execute-sql-mutation'
 import { applyAutoLimit } from '@/data/sql/utils'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useSelectedOrganizationQuery } from '@/hooks/misc/useSelectedOrganization'
 import { useSelectedProjectQuery } from '@/hooks/misc/useSelectedProject'
 import { BASE_PATH } from '@/lib/constants'
@@ -122,7 +122,7 @@ export const EditorPanel = () => {
 
   const currentValue = value || safeSql``
 
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const navigate = useNavigate()
   const { data: project } = useSelectedProjectQuery()
   const { data: org } = useSelectedOrganizationQuery()

@@ -1,5 +1,4 @@
 import { Link } from '@tanstack/react-router'
-import { useParams } from 'common'
 import {
   ActivityIcon,
   BarChartIcon,
@@ -13,6 +12,7 @@ import { Badge, cn, Tooltip, TooltipContent, TooltipTrigger } from 'ui'
 import { formatPercentage, numberFormatter } from './Charts.utils'
 import { useChartHoverState } from './useChartHoverState'
 import { ButtonTooltip } from '@/components/ui/ButtonTooltip'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { formatDateTime, useFormatDateTime } from '@/lib/datetime'
 import { formatBytes, formatBytesMinMB } from '@/lib/helpers'
 
@@ -108,7 +108,7 @@ export const ChartHeader = ({
   getHeaderStats,
   focusedIndex,
 }: ChartHeaderProps) => {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const { hoveredIndex, isHovered } = useChartHoverState(syncId || 'default')
   const [localHighlightedValue, setLocalHighlightedValue] = useState(highlightedValue)
   const [localHighlightedLabel, setLocalHighlightedLabel] = useState(highlightedLabel)

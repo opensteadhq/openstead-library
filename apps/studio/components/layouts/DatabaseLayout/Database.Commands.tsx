@@ -1,4 +1,3 @@
-import { useParams } from 'common'
 import { BlocksIcon, CodeIcon, DatabaseIcon, HistoryIcon, SearchIcon } from 'lucide-react'
 import type { CommandOptions } from 'ui-patterns/CommandMenu'
 import { useRegisterCommands } from 'ui-patterns/CommandMenu'
@@ -6,11 +5,11 @@ import { IRouteCommand } from 'ui-patterns/CommandMenu/internal/types'
 
 import { COMMAND_MENU_SECTIONS } from '@/components/interfaces/App/CommandMenu/CommandMenu.utils'
 import { orderCommandSectionsByPriority } from '@/components/interfaces/App/CommandMenu/ordering'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useIsFeatureEnabled } from '@/hooks/misc/useIsFeatureEnabled'
 
 export function useDatabaseGotoCommands(options?: CommandOptions) {
-  let { ref } = useParams()
-  ref ||= '_'
+  const ref = useOptionalProjectRef() || '_'
 
   const { databaseReplication, databaseRoles, integrationsWrappers } = useIsFeatureEnabled([
     'database:replication',

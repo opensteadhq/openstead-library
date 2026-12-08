@@ -1,9 +1,9 @@
-import { useParams } from 'common/hooks'
 import { XIcon } from 'lucide-react'
 import { HTMLMotionProps, motion } from 'motion/react'
 import { ReactNode } from 'react'
 import { Button, cn } from 'ui'
 
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useLocalStorageQuery } from '@/hooks/misc/useLocalStorage'
 
 // Base props common to all feature banners
@@ -42,7 +42,7 @@ export const FeatureBanner = ({
   bgAlt = false,
   ...props
 }: FeatureBannerProps) => {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const key = storageKey && typeof storageKey === 'function' ? storageKey(ref ?? '') : storageKey
 
   const [isDismissed, setIsDismissed] = useLocalStorageQuery(

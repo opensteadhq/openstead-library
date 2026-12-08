@@ -1,4 +1,4 @@
-import { useFlag, useParams } from 'common'
+import { useFlag } from 'common'
 import {
   Auth,
   Compute,
@@ -22,6 +22,7 @@ import type { Route } from '@/components/ui/ui.types'
 import { useProjectIssues } from '@/data/issues/useProjectIssues'
 import { EditorIndexPageLink } from '@/data/prefetchers/project.$ref.editor'
 import type { Project } from '@/data/projects/project-detail-query'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useIsFeatureEnabled } from '@/hooks/misc/useIsFeatureEnabled'
 import { useSelectedProjectQuery } from '@/hooks/misc/useSelectedProject'
 import { IS_PLATFORM, PROJECT_STATUS } from '@/lib/constants'
@@ -78,7 +79,7 @@ function getRouteContext(ref?: string, project?: Project): RouteContext {
 }
 
 export const useGenerateToolRoutes = (): Route[] => {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const { data: project } = useSelectedProjectQuery()
 
   const { isProjectActive, isProjectBuilding, buildingUrl } = getRouteContext(ref, project)
@@ -288,7 +289,7 @@ export const generateOtherRoutes = (
 
 // [Joshen] Main hook to consume as it standardizes the generation of the menu items
 export const useGenerateOtherRoutes = (): Route[] => {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const { data: project } = useSelectedProjectQuery()
   const { isEnabled: unifiedLogsEnabled } = useUnifiedLogsPreview()
   const isIssuesInboxEnabled = useFlag('issuesInbox')

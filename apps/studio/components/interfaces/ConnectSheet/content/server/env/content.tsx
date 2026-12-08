@@ -1,5 +1,3 @@
-import { useParams } from 'common'
-
 import { EnvRow } from '../common/EnvRow'
 import { SecretEnvRow } from '../common/SecretRow'
 import {
@@ -9,9 +7,10 @@ import {
 import { ApiKeysAccessNote } from '@/components/ui/ApiKeysAccessNote'
 import CopyButton from '@/components/ui/CopyButton'
 import { InlineLink } from '@/components/ui/InlineLink'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 
 function ServerEnvContent() {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const { apiUrl, publishableKey, jwksUrl, secret, buildEnv, canReadAPIKeys, apiKeysGrant } =
     useConnectServerEnv()
 

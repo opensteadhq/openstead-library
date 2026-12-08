@@ -1,5 +1,4 @@
 import { Link } from '@tanstack/react-router'
-import { useParams } from 'common'
 import {
   lazy,
   Suspense,
@@ -40,6 +39,7 @@ import { useProjectSettingsV2Query } from '@/data/config/project-settings-v2-que
 import { usePgbouncerConfigQuery } from '@/data/database/pgbouncer-config-query'
 import { useSupavisorConfigurationQuery } from '@/data/database/supavisor-configuration-query'
 import { useProjectAddonsQuery } from '@/data/subscriptions/project-addons-query'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useCheckEntitlements } from '@/hooks/misc/useCheckEntitlements'
 import { useDeploymentMode } from '@/hooks/misc/useDeploymentMode'
 import { useIsDataApiEnabled } from '@/hooks/misc/useIsDataApiEnabled'
@@ -58,7 +58,7 @@ interface ConnectStepsSectionProps {
  * Hook to fetch and prepare connection strings for step content.
  */
 function useConnectionStringPooler(deploymentMode: DeploymentMode): ConnectionStringPooler {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
   const { hasAccess: allowPgBouncerSelection } = useCheckEntitlements('dedicated_pooler')
   const isHighAvailability = useIsHighAvailability()
 
@@ -228,7 +228,7 @@ function StepContent({
 }
 
 export function ConnectStepsSection({ steps, state, projectKeys }: ConnectStepsSectionProps) {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const isAws = useIsAwsCloudProvider()
   const stepsContainerRef = useRef<HTMLDivElement | null>(null)
   const deploymentMode = useDeploymentMode()

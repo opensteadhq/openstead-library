@@ -1,13 +1,13 @@
-import { useFlag, useParams } from 'common'
+import { useFlag } from 'common'
 import type { CommandOptions } from 'ui-patterns/CommandMenu'
 import { useRegisterCommands } from 'ui-patterns/CommandMenu'
 import type { IRouteCommand } from 'ui-patterns/CommandMenu/internal/types'
 
 import { COMMAND_MENU_SECTIONS } from '@/components/interfaces/App/CommandMenu/CommandMenu.utils'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 
 export function useAdvisorsGoToCommands(options?: CommandOptions) {
-  let { ref } = useParams()
-  ref ||= '_'
+  const ref = useOptionalProjectRef() || '_'
   const isHealthAdvisorEnabled = useFlag('healthAdvisor')
 
   useRegisterCommands(

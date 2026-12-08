@@ -1,4 +1,3 @@
-import { useParams } from 'common'
 import { useMemo } from 'react'
 import {
   createMcpCopyHandler,
@@ -11,11 +10,12 @@ import {
 import { ShimmeringLoader } from 'ui-patterns/ShimmeringLoader'
 
 import type { StepContentProps } from '@/components/interfaces/ConnectSheet/Connect.types'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { IS_PLATFORM } from '@/lib/constants'
 import { useTrack } from '@/lib/telemetry/track'
 
 function McpCursorContent({ state, projectKeys }: StepContentProps) {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
 
   if (!projectRef) {
     return (

@@ -1,4 +1,3 @@
-import { useParams } from 'common'
 import { useMemo } from 'react'
 import {
   FEATURE_GROUPS_NON_PLATFORM,
@@ -7,13 +6,14 @@ import {
 } from 'ui-patterns/McpUrlBuilder'
 
 import { StepContentProps } from './Connect.types'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { IS_PLATFORM } from '@/lib/constants'
 
 export function useMcpUrl(
   state: StepContentProps['state'],
   projectKeys: StepContentProps['projectKeys']
 ): string {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
   const readonly = Boolean(state.mcpReadonly)
 
   return useMemo(() => {

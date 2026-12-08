@@ -1,4 +1,3 @@
-import { useParams } from 'common'
 import { useMemo } from 'react'
 
 import { CONNECTION_SOURCE_LOAD_BALANCER } from './Connect.constants'
@@ -13,6 +12,7 @@ import { usePgbouncerConfigQuery } from '@/data/database/pgbouncer-config-query'
 import { useSupavisorConfigurationQuery } from '@/data/database/supavisor-configuration-query'
 import { useReadReplicasQuery } from '@/data/read-replicas/replicas-query'
 import { useProjectAddonsQuery } from '@/data/subscriptions/project-addons-query'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useCheckEntitlements } from '@/hooks/misc/useCheckEntitlements'
 import { useIsHighAvailability } from '@/hooks/misc/useSelectedProject'
 import { pluckObjectFields } from '@/lib/helpers'
@@ -23,7 +23,7 @@ import { pluckObjectFields } from '@/lib/helpers'
  * A failed or disabled query doesn't count as loading.
  */
 export const useIsLoadingConnectionStringDatabases = () => {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
   const isHighAvailability = useIsHighAvailability()
 
   const { isLoading: isLoadingDatabases } = useReadReplicasQuery({ projectRef })
@@ -47,7 +47,7 @@ export const useIsLoadingConnectionStringDatabases = () => {
  * the other tabs like "Framework" and "ORM" too. However, leaving them out for now and only updating "Direct"
  */
 export const useConnectionStringDatabases = (deploymentMode: DeploymentMode) => {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
   const { hasAccess: allowPgBouncerSelection } = useCheckEntitlements('dedicated_pooler')
   const isHighAvailability = useIsHighAvailability()
 

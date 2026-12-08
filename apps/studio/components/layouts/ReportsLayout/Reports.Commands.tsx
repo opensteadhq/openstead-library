@@ -1,16 +1,15 @@
-import { useParams } from 'common'
 import { useMemo } from 'react'
 import type { CommandOptions, ICommand } from 'ui-patterns/CommandMenu'
 import { orderSectionFirst, useQuery, useRegisterCommands } from 'ui-patterns/CommandMenu'
 
 import { COMMAND_MENU_SECTIONS } from '@/components/interfaces/App/CommandMenu/CommandMenu.utils'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useIsFeatureEnabled } from '@/hooks/misc/useIsFeatureEnabled'
 
 const QUERY_PERFORMANCE_COMMAND_ID = 'nav-reports-query-performance'
 
 export function useReportsGotoCommands(options?: CommandOptions) {
-  let { ref } = useParams()
-  ref ||= '_'
+  const ref = useOptionalProjectRef() || '_'
 
   const { reportsAll } = useIsFeatureEnabled(['reports:all'])
 

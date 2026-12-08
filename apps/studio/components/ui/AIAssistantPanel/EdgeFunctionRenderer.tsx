@@ -1,4 +1,3 @@
-import { useParams } from 'common'
 import { useMemo, useState } from 'react'
 
 import { EdgeFunctionBlock } from '../EdgeFunctionBlock/EdgeFunctionBlock'
@@ -6,6 +5,7 @@ import { Confirm } from './Confirm'
 import { type ConfirmFooterApprovalState } from './Confirm.utils'
 import { useProjectSettingsV2Query } from '@/data/config/project-settings-v2-query'
 import { useEdgeFunctionQuery } from '@/data/edge-functions/edge-function-query'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useTrack } from '@/lib/telemetry/track'
 
 interface EdgeFunctionRendererProps {
@@ -31,7 +31,7 @@ export const EdgeFunctionRenderer = ({
   errorText,
   confirmState,
 }: EdgeFunctionRendererProps) => {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const track = useTrack()
   const [showReplaceWarning, setShowReplaceWarning] = useState(false)
 

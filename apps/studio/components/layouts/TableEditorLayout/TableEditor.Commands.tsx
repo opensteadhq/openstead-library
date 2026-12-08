@@ -1,10 +1,10 @@
-import { useParams } from 'common'
 import { Table2Icon } from 'lucide-react'
 import type { CommandOptions } from 'ui-patterns/CommandMenu'
 import { useRegisterCommands } from 'ui-patterns/CommandMenu'
 
 import { COMMAND_MENU_SECTIONS } from '@/components/interfaces/App/CommandMenu/CommandMenu.utils'
 import { orderCommandSectionsByPriority } from '@/components/interfaces/App/CommandMenu/ordering'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useSelectedProjectQuery } from '@/hooks/misc/useSelectedProject'
 
 export function useProjectLevelTableEditorCommands(options?: CommandOptions) {
@@ -32,8 +32,7 @@ export function useProjectLevelTableEditorCommands(options?: CommandOptions) {
 }
 
 export function useTableEditorGotoCommands(options?: CommandOptions) {
-  let { ref } = useParams()
-  ref ||= '_'
+  const ref = useOptionalProjectRef() || '_'
 
   useRegisterCommands(
     COMMAND_MENU_SECTIONS.TABLE,

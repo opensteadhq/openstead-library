@@ -1,5 +1,4 @@
 import { Link } from '@tanstack/react-router'
-import { useParams } from 'common'
 import { Loader2Icon } from 'lucide-react'
 import { useEffect, useEffectEvent, type PropsWithChildren, type ReactNode } from 'react'
 import { Button } from 'ui'
@@ -18,6 +17,7 @@ import {
 } from '@/data/content/notebooks/notebook-operations'
 import { useNotebookQuery } from '@/data/content/notebooks/notebook-query'
 import { toWireNotebook } from '@/data/content/notebooks/notebook-schema'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { contract as createNotebookContract } from '@/lib/ai/tools/create-notebook'
 import { contract as deleteNotebookContract } from '@/lib/ai/tools/delete-notebook'
 import { contract as updateNotebookContract } from '@/lib/ai/tools/update-notebook'
@@ -100,7 +100,7 @@ const MODE_CONTRACTS = {
 } as const satisfies Record<NotebookProposalMode, unknown>
 
 export const NotebookProposalRenderer = (props: NotebookProposalRendererProps) => {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const { mode, state, input, output, confirmState, onApprove, onDeny, denyWithReason } = props
 
   if (
@@ -165,7 +165,7 @@ function UpdateNotebookTerminalSummary({
   state,
   output,
 }: Pick<NotebookProposalRendererProps, 'state' | 'output'>) {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const parsedOutput = updateNotebookContract.outputSchema.safeParse(output)
   const label =
     state === 'output-available'
@@ -386,7 +386,7 @@ function UpdateNotebookProposal({
   onDeny,
   denyWithReason,
 }: NotebookProposalStepPropsWithOutput) {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const notebooksSnap = useNotebooksStateSnapshot()
   const parsedInput = updateNotebookContract.inputSchema.safeParse(input)
   const isCompleted = state === 'output-available'
@@ -524,7 +524,7 @@ function DeleteNotebookProposal({
   onApprove,
   onDeny,
 }: NotebookProposalStepPropsWithOutput) {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const notebooksSnap = useNotebooksStateSnapshot()
   const parsedInput = deleteNotebookContract.inputSchema.safeParse(input)
   const isCompleted = state === 'output-available'
