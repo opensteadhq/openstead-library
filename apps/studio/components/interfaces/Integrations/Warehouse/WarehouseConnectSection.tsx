@@ -1,5 +1,4 @@
 import { Link } from '@tanstack/react-router'
-import { useParams } from 'common'
 import { EyeIcon, EyeOffIcon, KeyRoundIcon, Loader2Icon } from 'lucide-react'
 import { useRef, useState } from 'react'
 import { toast } from 'sonner'
@@ -42,6 +41,7 @@ import { AlertError } from '@/components/ui/AlertError'
 import CopyButton from '@/components/ui/CopyButton'
 import { useUpdateWarehouseCatalogMutation } from '@/data/warehouse/warehouse-catalog-mutation'
 import { useWarehouseCatalogQuery } from '@/data/warehouse/warehouse-catalog-query'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import {
   DUCKLAKE_METADATA_PASSWORD_ENV_VAR,
   DUCKLAKE_S3_SECRET_ENV_VAR,
@@ -323,7 +323,7 @@ interface WarehouseConnectionCardProps {
 }
 
 export const WarehouseConnectionCard = ({ variant = 'default' }: WarehouseConnectionCardProps) => {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
   const { params, setConnectParams } = useConnectSheetParams()
   const engine: QueryEngine = params.warehouseQueryEngine === 'duckdb' ? 'duckdb' : 'flightsql'
 
