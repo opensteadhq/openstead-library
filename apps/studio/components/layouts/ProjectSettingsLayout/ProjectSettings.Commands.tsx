@@ -1,22 +1,23 @@
-import { useFlag, useParams } from 'common'
-import { parseAsBoolean, useQueryState } from 'nuqs'
+import { useFlag } from 'common'
 import type { CommandOptions, ICommand } from 'ui-patterns/CommandMenu'
 import { useRegisterCommands, useSetCommandMenuOpen } from 'ui-patterns/CommandMenu'
 import { IRouteCommand } from 'ui-patterns/CommandMenu/internal/types'
 
 import { COMMAND_MENU_SECTIONS } from '@/components/interfaces/App/CommandMenu/CommandMenu.utils'
 import { useIsPlatformWebhooksEnabled } from '@/components/interfaces/App/FeaturePreview/FeaturePreviewContext'
+import { useOpenConnectSheet } from '@/components/interfaces/ConnectSheet/useOpenConnectSheet'
 import { useIsDiskConfigurationSupported } from '@/components/interfaces/DiskManagement/useIsDiskConfigurationSupported'
+import { useOptionalOrganizationSlug, useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useIsFeatureEnabled } from '@/hooks/misc/useIsFeatureEnabled'
 import { IS_PLATFORM } from '@/lib/constants'
 
 export function useProjectSettingsGotoCommands(options?: CommandOptions) {
-  const [, setShowConnect] = useQueryState('showConnect', parseAsBoolean.withDefault(false))
+  const openConnectSheet = useOpenConnectSheet()
   const setIsOpen = useSetCommandMenuOpen()
-  let { ref, slug } = useParams()
+  const ref = useOptionalProjectRef() || '_'
+  const slug = useOptionalOrganizationSlug()
   const platformWebhooksEnabled = useIsPlatformWebhooksEnabled()
   const showConfigDrift = useFlag('ConfigDrift')
-  ref ||= '_'
   const hasOrgSlug = typeof slug === 'string' && slug.length > 0 && slug !== '_'
   const isDiskConfigSupported = useIsDiskConfigurationSupported()
 
@@ -220,7 +221,7 @@ export function useProjectSettingsGotoCommands(options?: CommandOptions) {
         id: 'nav-project-settings-connection-string',
         name: 'Connection string',
         action: () => {
-          setShowConnect(true)
+          openConnectSheet()
           setIsOpen(false)
         },
         defaultHidden: true,
