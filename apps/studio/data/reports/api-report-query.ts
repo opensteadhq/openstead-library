@@ -1,5 +1,5 @@
 import { useQueries } from '@tanstack/react-query'
-import { FeatureFlagContext, useFlag, useParams } from 'common'
+import { FeatureFlagContext, useFlag } from 'common'
 import isEqual from 'lodash/isEqual'
 import { useContext, useState } from 'react'
 
@@ -15,6 +15,7 @@ import { executeAnalyticsSql } from '@/data/logs/execute-analytics-sql'
 import { logsAllEndpointUrl } from '@/data/logs/logs-endpoint'
 import type { SafeLogSqlFragment } from '@/data/logs/safe-analytics-sql'
 import { reportKeys, type ApiReportRequestParams } from '@/data/reports/keys'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { IS_PLATFORM } from '@/lib/constants'
 import { useDatabaseSelectorStateSnapshot } from '@/state/database-selector'
 
@@ -62,7 +63,7 @@ const fetchApiReportMetric = async ({
 }
 
 export const useApiReport = () => {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
   const state = useDatabaseSelectorStateSnapshot()
   const flagUseOtel = useFlag('otelReports')
   const { hasLoaded: hasLoadedFlags } = useContext(FeatureFlagContext)

@@ -1,10 +1,11 @@
 import { useQuery } from '@tanstack/react-query'
-import { LOCAL_STORAGE_KEYS, useFeatureFlags, useFlag, useParams } from 'common'
+import { LOCAL_STORAGE_KEYS, useFeatureFlags, useFlag } from 'common'
 
 import { replicaKeys } from './keys'
 import { DashboardPreference } from '@/components/interfaces/Settings/General/DashboardPreferences'
 import type { components } from '@/data/api'
 import { get, handleError } from '@/data/fetchers'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useLocalStorageQuery } from '@/hooks/misc/useLocalStorage'
 import { useSelectedProjectQuery } from '@/hooks/misc/useSelectedProject'
 import type { StudioError } from '@/lib/errors/studio-errors'
@@ -93,7 +94,7 @@ export const useConnectionStringForReadOps = (): {
   identifier: string | undefined
   connectionString: string | undefined | null
 } => {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
   const { hasLoaded: flagsLoaded } = useFeatureFlags()
   const showDashboardPreferences = useFlag('dashboardPreferences')
 

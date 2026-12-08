@@ -1,11 +1,10 @@
-import { useParams } from 'common'
-
 import { PRESET_CONFIG } from '@/components/interfaces/Reports/Reports.constants'
 import { queriesFactory } from '@/components/interfaces/Reports/Reports.utils'
 import { DbQueryHook } from '@/hooks/analytics/useDbQuery'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 
 export const useDatabaseReport = () => {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
 
   const queryHooks = queriesFactory<keyof typeof PRESET_CONFIG.database.queries>(
     PRESET_CONFIG.database.queries,

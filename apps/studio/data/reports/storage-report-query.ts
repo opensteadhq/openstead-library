@@ -1,4 +1,4 @@
-import { FeatureFlagContext, useFlag, useParams } from 'common'
+import { FeatureFlagContext, useFlag } from 'common'
 import isEqual from 'lodash/isEqual'
 import { useContext, useEffect, useState } from 'react'
 
@@ -6,12 +6,13 @@ import { PRESET_CONFIG } from '@/components/interfaces/Reports/Reports.constants
 import { ReportFilterItem } from '@/components/interfaces/Reports/Reports.types'
 import { getLogsSql, queriesFactory } from '@/components/interfaces/Reports/Reports.utils'
 import type { LogsEndpointParams } from '@/components/interfaces/Settings/Logs/Logs.types'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import type { ReportDateRange } from '@/hooks/misc/useReportDateRange'
 import { IS_PLATFORM } from '@/lib/constants'
 import { useDatabaseSelectorStateSnapshot } from '@/state/database-selector'
 
 export const useStorageReport = (dateRange: ReportDateRange) => {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
   const [filters, setFilters] = useState<ReportFilterItem[]>([])
   const state = useDatabaseSelectorStateSnapshot()
   const desiredUseOtel = useFlag('otelReports')
