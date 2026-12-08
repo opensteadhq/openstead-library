@@ -1,4 +1,3 @@
-import { useParams } from 'common'
 import { LockIcon } from 'lucide-react'
 import { toast } from 'sonner'
 import {
@@ -16,6 +15,7 @@ import { Admonition } from 'ui-patterns/Admonition'
 import { InlineLink } from '@/components/ui/InlineLink'
 import { useAuthorizedAppRevokeMutation } from '@/data/oauth/authorized-app-revoke-mutation'
 import type { AuthorizedApp } from '@/data/oauth/authorized-apps-query'
+import { useOptionalOrganizationSlug } from '@/hooks/misc/routeParams'
 
 export interface RevokeAppModalProps {
   selectedApp?: AuthorizedApp
@@ -29,7 +29,7 @@ export const RevokeAppModal = ({
   orgSlug: slugOverride,
   onClose,
 }: RevokeAppModalProps) => {
-  const { slug: slugParam } = useParams()
+  const slugParam = useOptionalOrganizationSlug()
   const orgSlug = slugOverride ?? slugParam
   const { mutateAsync: revokeAuthorizedApp } = useAuthorizedAppRevokeMutation({
     onSuccess: () => {

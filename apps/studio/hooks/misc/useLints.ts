@@ -1,6 +1,5 @@
-import { useParams } from 'common'
-
 import { useProjectLintsQuery } from '@/data/lint/lint-query'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 
 /**
  * Hook to fetch and filter project lints
@@ -14,7 +13,7 @@ import { useProjectLintsQuery } from '@/data/lint/lint-query'
  * @returns {Array} errorLints - Security lints with ERROR level
  */
 export const useLints = () => {
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const { data } = useProjectLintsQuery({
     projectRef: ref,
   })

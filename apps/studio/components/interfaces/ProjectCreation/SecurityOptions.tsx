@@ -1,4 +1,3 @@
-import { useParams } from 'common'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { useId } from 'react'
 import { UseFormReturn, useFormState } from 'react-hook-form'
@@ -18,6 +17,7 @@ import { FormItemLayout } from 'ui-patterns/form/FormItemLayout/FormItemLayout'
 import { CreateProjectForm } from './ProjectCreation.schema'
 import { InlineLink } from '@/components/ui/InlineLink'
 import Panel from '@/components/ui/Panel'
+import { useOptionalOrganizationSlug } from '@/hooks/misc/routeParams'
 import {
   useDataApiRevokeOnCreateDefaultEnabled,
   useTrackDefaultPrivilegesExposure,
@@ -31,7 +31,7 @@ interface SecurityOptionsProps {
 }
 
 export const SecurityOptions = ({ form, layout = 'horizontal', surface }: SecurityOptionsProps) => {
-  const { slug } = useParams()
+  const slug = useOptionalOrganizationSlug()
   const apiAccessOptionsId = useId()
   const reduceMotion = useReducedMotion()
   const isDataApiRevokeOnCreateDefault = useDataApiRevokeOnCreateDefaultEnabled()

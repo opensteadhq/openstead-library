@@ -1,4 +1,4 @@
-import { useFeatureFlags, useParams } from 'common'
+import { useFeatureFlags } from 'common'
 import { EarthIcon, Loader2Icon } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { UseFormReturn } from 'react-hook-form'
@@ -41,6 +41,7 @@ import { RegionFlag } from '@/components/ui/RegionFlag'
 import { useDefaultRegionQuery } from '@/data/misc/get-default-region-query'
 import { useOrganizationAvailableRegionsQuery } from '@/data/organizations/organization-available-regions-query'
 import type { DesiredInstanceSize } from '@/data/projects/new-project.constants'
+import { useOptionalOrganizationSlug } from '@/hooks/misc/routeParams'
 import { DOCS_URL } from '@/lib/constants'
 import { useTrack } from '@/lib/telemetry/track'
 
@@ -85,7 +86,7 @@ export const RegionSelector = ({
   isLoading: isParentLoading = false,
   isFreePlan,
 }: RegionSelectorProps) => {
-  const { slug } = useParams()
+  const slug = useOptionalOrganizationSlug()
   const track = useTrack()
   const cloudProvider = form.getValues('cloudProvider') as CloudProvider
   const highAvailability = useWatch({ control: form.control, name: 'highAvailability' })

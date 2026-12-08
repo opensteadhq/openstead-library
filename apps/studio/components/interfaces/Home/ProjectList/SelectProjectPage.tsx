@@ -1,5 +1,5 @@
 import { useLocation } from '@tanstack/react-router'
-import { IS_PLATFORM, useParams } from 'common'
+import { IS_PLATFORM } from 'common'
 import { AlertTriangleIcon } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import {
@@ -30,6 +30,7 @@ import {
 import { ProjectList } from '@/components/interfaces/Home/ProjectList/ProjectList'
 import { HomePageActions } from '@/components/interfaces/HomePageActions'
 import { useOrganizationsQuery } from '@/data/organizations/organizations-query'
+import { useOptionalOrganizationSlug } from '@/hooks/misc/routeParams'
 import { useLastVisitedOrganization } from '@/hooks/misc/useLastVisitedOrganization'
 import { withAuth } from '@/hooks/misc/withAuth'
 
@@ -46,7 +47,7 @@ function SelectProject() {
     .split('/')
     .filter(Boolean)
   const routeSlug = trailingSegments.length > 0 ? trailingSegments : undefined
-  const { slug } = useParams()
+  const slug = useOptionalOrganizationSlug()
 
   const { lastVisitedOrganization } = useLastVisitedOrganization()
 

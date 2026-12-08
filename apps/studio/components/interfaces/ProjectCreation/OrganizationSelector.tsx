@@ -1,6 +1,5 @@
 import { useQueryClient } from '@tanstack/react-query'
 import { useNavigate } from '@tanstack/react-router'
-import { useParams } from 'common'
 import { useEffect } from 'react'
 import { UseFormReturn } from 'react-hook-form'
 import {
@@ -22,6 +21,7 @@ import { NoPermission } from '@/components/ui/NoPermission'
 import Panel from '@/components/ui/Panel'
 import { useOrganizationsQuery } from '@/data/organizations/organizations-query'
 import { permissionKeys } from '@/data/permissions/keys'
+import { useOptionalOrganizationSlug } from '@/hooks/misc/routeParams'
 import { FGA_PERMISSIONS, useAsyncCheckPermissionsV2 } from '@/hooks/misc/useCheckPermissionsV2'
 import { useSelectedOrganizationQuery } from '@/hooks/misc/useSelectedOrganization'
 
@@ -35,7 +35,7 @@ export const OrganizationSelector = ({
   disableOrganizationSelection,
 }: OrganizationSelectorProps) => {
   const navigate = useNavigate()
-  const { slug } = useParams()
+  const slug = useOptionalOrganizationSlug()
   const queryClient = useQueryClient()
   const { data: currentOrg } = useSelectedOrganizationQuery()
   const { can: isAdmin } = useAsyncCheckPermissionsV2(FGA_PERMISSIONS.ORGANIZATION.PROJECTS_CREATE)

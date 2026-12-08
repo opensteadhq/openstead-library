@@ -1,5 +1,5 @@
 import { getRouteApi, useLocation, useNavigate } from '@tanstack/react-router'
-import { LOCAL_STORAGE_KEYS, useFlag, useIsMFAEnabled, useMountEffect, useParams } from 'common'
+import { LOCAL_STORAGE_KEYS, useFlag, useIsMFAEnabled, useMountEffect } from 'common'
 import { Home } from 'icons'
 import { isUndefined } from 'lodash'
 import {
@@ -46,6 +46,7 @@ import {
 import { ORG_SETTINGS_ROUTES } from '@/components/layouts/OrganizationLayout/OrganizationLayout.utils'
 import { DynamicLink } from '@/components/ui/DynamicLink'
 import { ProjectIndexPageLink } from '@/data/prefetchers/project.$ref'
+import { useOptionalOrganizationSlug, useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useHideSidebar } from '@/hooks/misc/useHideSidebar'
 import { useIsFeatureEnabled } from '@/hooks/misc/useIsFeatureEnabled'
 import { useLints } from '@/hooks/misc/useLints'
@@ -146,7 +147,7 @@ export const Sidebar = ({ className, ...props }: SidebarProps) => {
 }
 
 export const SidebarContent = ({ footer }: { footer?: ReactNode }) => {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
 
   return (
     <>
@@ -269,7 +270,7 @@ const ActiveDot = ({ hasErrors, hasWarnings }: { hasErrors: boolean; hasWarnings
 const ProjectLinks = () => {
   const pathname = useLocation({ select: (location) => location.pathname })
   const track = useTrack()
-  const { ref } = useParams()
+  const ref = useOptionalProjectRef()
   const { data: project, isPending: isProjectPending } = useSelectedProjectQuery()
   const { securityLints, errorLints } = useLints()
 
@@ -406,7 +407,7 @@ const rootRouteApi = getRouteApi('__root__')
 
 const OrganizationLinks = () => {
   const pathname = useLocation({ select: (location) => location.pathname })
-  const { slug } = useParams()
+  const slug = useOptionalOrganizationSlug()
   const orgSlug = rootRouteApi.useSearch({ select: (s) => s.orgSlug })
 
   const organizationSlug: string = slug ?? orgSlug ?? ''

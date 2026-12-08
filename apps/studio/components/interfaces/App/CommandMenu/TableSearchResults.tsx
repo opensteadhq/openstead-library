@@ -1,5 +1,4 @@
 import { useIntersectionObserver } from '@uidotdev/usehooks'
-import { useParams } from 'common'
 import { DatabaseIcon, Loader2Icon } from 'lucide-react'
 import { useEffect, useMemo } from 'react'
 
@@ -10,6 +9,7 @@ import {
   type SearchResult,
 } from './ContextSearchResults.shared'
 import { useInfiniteTablesQuery } from '@/data/tables/tables-query'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useSelectedProjectQuery } from '@/hooks/misc/useSelectedProject'
 
 interface TableSearchResultsProps {
@@ -17,7 +17,7 @@ interface TableSearchResultsProps {
 }
 
 export function TableSearchResults({ debouncedFilterString }: TableSearchResultsProps) {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
   const { data: project } = useSelectedProjectQuery()
 
   const [sentinelRef, sentinelEntry] = useIntersectionObserver({

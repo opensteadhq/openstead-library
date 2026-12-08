@@ -1,4 +1,3 @@
-import { useParams } from 'common'
 import { Admonition } from 'ui-patterns/Admonition'
 
 import { ExceedFreeProjectLimitMembers } from '@/components/ui/ExceedFreeProjectLimitMembers'
@@ -7,13 +6,14 @@ import Panel from '@/components/ui/Panel'
 import { UpgradePlanButton } from '@/components/ui/UpgradePlanButton'
 import type { MemberWithFreeProjectLimit } from '@/data/organizations/free-project-limit-check-query'
 import { useOrganizationMembersQuery } from '@/data/organizations/organization-members-query'
+import { useOptionalOrganizationSlug } from '@/hooks/misc/routeParams'
 
 interface FreeProjectLimitWarningProps {
   membersExceededLimit: MemberWithFreeProjectLimit[]
 }
 
 export const FreeProjectLimitWarning = ({ membersExceededLimit }: FreeProjectLimitWarningProps) => {
-  const { slug } = useParams()
+  const slug = useOptionalOrganizationSlug()
   const { data: orgMembers } = useOrganizationMembersQuery({ slug })
   const hasMultipleMembers = (orgMembers ?? []).filter((member) => !member.invited_id).length > 1
 

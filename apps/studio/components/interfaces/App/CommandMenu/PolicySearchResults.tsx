@@ -1,4 +1,3 @@
-import { useParams } from 'common'
 import { Auth } from 'icons'
 import { Loader2Icon } from 'lucide-react'
 import { useMemo } from 'react'
@@ -10,6 +9,7 @@ import {
   type SearchResult,
 } from './ContextSearchResults.shared'
 import { useDatabasePoliciesQuery } from '@/data/database-policies/database-policies-query'
+import { useOptionalProjectRef } from '@/hooks/misc/routeParams'
 import { useSelectedProjectQuery } from '@/hooks/misc/useSelectedProject'
 
 interface PolicySearchResultsProps {
@@ -17,7 +17,7 @@ interface PolicySearchResultsProps {
 }
 
 export function PolicySearchResults({ query }: PolicySearchResultsProps) {
-  const { ref: projectRef } = useParams()
+  const projectRef = useOptionalProjectRef()
   const { data: project } = useSelectedProjectQuery()
 
   const trimmedQuery = query.trim()

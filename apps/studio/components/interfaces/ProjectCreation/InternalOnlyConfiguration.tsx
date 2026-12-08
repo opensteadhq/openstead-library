@@ -1,4 +1,3 @@
-import { useParams } from 'common'
 import { useRef } from 'react'
 import { UseFormReturn } from 'react-hook-form'
 import { type CloudProvider } from 'shared-data'
@@ -20,6 +19,7 @@ import { PostgresVersionSelector } from './PostgresVersionSelector'
 import { CreateProjectForm } from './ProjectCreation.schema'
 import { canOverrideKubernetesCluster, isProductionEnvironment } from './ProjectCreation.utils'
 import Panel from '@/components/ui/Panel'
+import { useOptionalOrganizationSlug } from '@/hooks/misc/routeParams'
 
 interface InternalOnlyConfigurationProps {
   form: UseFormReturn<CreateProjectForm>
@@ -30,7 +30,7 @@ export const InternalOnlyConfiguration = ({
   form,
   isV3AdvancedDeploymentEnabled,
 }: InternalOnlyConfigurationProps) => {
-  const { slug } = useParams()
+  const slug = useOptionalOrganizationSlug()
   const showNonProdFields = !isProductionEnvironment()
   const canConfigureDeployment = showNonProdFields || isV3AdvancedDeploymentEnabled
   const highAvailability = useWatch({ control: form.control, name: 'highAvailability' })
