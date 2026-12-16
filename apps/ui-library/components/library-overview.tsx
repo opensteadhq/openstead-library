@@ -163,15 +163,15 @@ export function LibraryOverview() {
         )}
         <div className="flex flex-col justify-between gap-5 border-t pt-8 sm:flex-row sm:items-center">
           <p className="max-w-xl text-lg text-foreground-muted">
-            Components, blocks, and starter apps for Supabase. Add blocks to your project with a
-            single command.
+            Components, blocks, and starter apps for Openstead. Explore the source and adapt them
+            to your project.
           </p>
           <div className="flex flex-wrap items-center gap-3">
             <Button asChild variant="default">
               <Link href="/docs/getting-started/quickstart">Get started</Link>
             </Button>
             <Button asChild variant="text" iconRight={<ArrowUpRight className="size-3.5" />}>
-              <a href="https://supabase.com/docs/guides/ai-tools/ai-skills">Install skills</a>
+              <a href="https://openstead.tech/docs">Install skills</a>
             </Button>
           </div>
         </div>

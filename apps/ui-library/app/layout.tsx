@@ -24,15 +24,15 @@ const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? ''
 const FAVICON_ROUTE = process.env.NODE_ENV === 'development' ? '/favicon/local' : '/favicon'
 
 export const metadata: Metadata = {
-  applicationName: 'Supabase Library',
-  title: 'Supabase Library',
-  description: 'Supabase blocks and starter apps for authentication, storage, realtime, and more',
-  metadataBase: new URL('https://supabase.com'),
+  applicationName: 'Openstead Library',
+  title: 'Openstead Library',
+  description: 'Openstead blocks and starter apps for authentication, storage, realtime, and more',
+  metadataBase: new URL('https://library.openstead.tech'),
   icons: genFaviconData(BASE_PATH, FAVICON_ROUTE),
   manifest: `${BASE_PATH}${FAVICON_ROUTE}/manifest.json`,
   openGraph: {
     type: 'article',
-    authors: 'Supabase',
+    authors: 'Openstead',
     url: libraryUrl(''),
     images: `${BASE_PATH}/img/supabase-og-image.png`,
     publishedTime: new Date().toISOString(),
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@supabase',
-    creator: '@supabase',
+    site: '@openstead',
+    creator: '@openstead',
     images: `${BASE_PATH}/img/supabase-og-image.png`,
   },
 }

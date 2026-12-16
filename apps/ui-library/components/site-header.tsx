@@ -1,6 +1,5 @@
 'use client'
 
-import supabaseLogoIcon from 'common/assets/images/supabase-logo-icon.svg'
 import { ArrowUpRight, ChevronRight, Code2, Grid2X2 } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -47,9 +46,9 @@ export function SiteHeader() {
           <Link
             href="/"
             className="flex items-center gap-2 text-sm font-medium tracking-tight"
-            aria-label="Supabase Library home"
+            aria-label="Openstead Library home"
           >
-            <Image src={supabaseLogoIcon} alt="" width={24} height={24} />
+            <Image src="/openstead-mark.svg" alt="" width={24} height={24} />
             <span aria-hidden="true" className="text-border">
               /
             </span>
@@ -183,7 +182,7 @@ export function SiteHeader() {
             className="hidden h-8 w-8 p-0 text-muted-foreground hover:text-foreground sm:inline-flex"
             aria-label="View source on GitHub"
           >
-            <a href="https://github.com/supabase/supabase/tree/master/apps/ui-library">
+            <a href="https://github.com/opensteadhq/openstead-library/tree/master/apps/ui-library">
               <Code2 size={16} />
             </a>
           </Button>
@@ -194,7 +193,7 @@ export function SiteHeader() {
             className="hidden h-8 px-3 text-sm font-medium text-muted-foreground hover:text-foreground sm:inline-flex"
             iconRight={<ArrowUpRight size={14} />}
           >
-            <a href="https://supabase.com/docs">Docs</a>
+            <a href="https://openstead.tech/docs">Docs</a>
           </Button>
           <ThemeSwitcherDropdown />
           <Sidebar />

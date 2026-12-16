@@ -12,7 +12,7 @@ export const libraryCategories = [
     description: 'Sign-in, sessions, and account management.',
   },
   { name: 'Database', slug: 'database', description: 'Connect your interface to Postgres data.' },
-  { name: 'Storage', slug: 'storage', description: 'Upload files with Supabase Storage.' },
+  { name: 'Storage', slug: 'storage', description: 'Upload files with Openstead Storage.' },
   { name: 'Realtime', slug: 'realtime', description: 'Build experiences that stay in sync.' },
   {
     name: 'Messaging',
