@@ -29,11 +29,11 @@
         "card",
         "input",
         "label",
-        "https://supabase.com/library/r/safe-next-path.json"
+        "https://library.openstead.tech/library/r/safe-next-path.json"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -102,22 +102,22 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/client.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/middleware.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/middleware.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/server.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_OPENSTEAD_URL` and `NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "NEXT_PUBLIC_SUPABASE_URL": "",
-        "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NEXT_PUBLIC_OPENSTEAD_URL": "",
+        "NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -130,7 +130,7 @@
         "card",
         "input",
         "label",
-        "https://supabase.com/library/r/safe-next-path.json"
+        "https://library.openstead.tech/library/r/safe-next-path.json"
       ],
       "files": [
         {
@@ -150,17 +150,17 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/clients/react/lib/supabase/client.ts",
+          "path": "registry/default/clients/react/lib/openstead/client.ts",
           "type": "registry:lib"
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -173,13 +173,13 @@
         "card",
         "input",
         "label",
-        "https://supabase.com/library/r/safe-next-path.json"
+        "https://library.openstead.tech/library/r/safe-next-path.json"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
+        "@openstead/ssr@latest",
         "@react-router/dev@latest",
         "@react-router/fs-routes@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -228,18 +228,18 @@
           "target": "app/routes.ts"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/client.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/server.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -252,11 +252,11 @@
         "card",
         "input",
         "label",
-        "https://supabase.com/library/r/safe-next-path.json"
+        "https://library.openstead.tech/library/r/safe-next-path.json"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -321,22 +321,22 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/blocks/password-based-auth-tanstack/lib/supabase/fetch-user-server-fn.ts",
+          "path": "registry/default/blocks/password-based-auth-tanstack/lib/openstead/fetch-user-server-fn.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -347,11 +347,11 @@
       "registryDependencies": [
         "button",
         "card",
-        "https://supabase.com/library/r/safe-next-path.json"
+        "https://library.openstead.tech/library/r/safe-next-path.json"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -388,22 +388,22 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/client.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/middleware.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/middleware.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/server.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_OPENSTEAD_URL` and `NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "NEXT_PUBLIC_SUPABASE_URL": "",
-        "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NEXT_PUBLIC_OPENSTEAD_URL": "",
+        "NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -421,17 +421,17 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/clients/react/lib/supabase/client.ts",
+          "path": "registry/default/clients/react/lib/openstead/client.ts",
           "type": "registry:lib"
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -442,13 +442,13 @@
       "registryDependencies": [
         "button",
         "card",
-        "https://supabase.com/library/r/safe-next-path.json"
+        "https://library.openstead.tech/library/r/safe-next-path.json"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
+        "@openstead/ssr@latest",
         "@react-router/dev@latest",
         "@react-router/fs-routes@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -482,18 +482,18 @@
           "target": "app/routes.ts"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/client.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/server.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -504,11 +504,11 @@
       "registryDependencies": [
         "button",
         "card",
-        "https://supabase.com/library/r/safe-next-path.json"
+        "https://library.openstead.tech/library/r/safe-next-path.json"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -516,7 +516,7 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/blocks/social-auth-tanstack/lib/supabase/fetch-user-server-fn.ts",
+          "path": "registry/default/blocks/social-auth-tanstack/lib/openstead/fetch-user-server-fn.ts",
           "type": "registry:lib"
         },
         {
@@ -545,18 +545,18 @@
           "target": "routes/login.tsx"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -571,8 +571,8 @@
       "dependencies": [
         "react-dropzone",
         "lucide-react",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -584,22 +584,22 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/client.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/middleware.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/middleware.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/server.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_OPENSTEAD_URL` and `NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "NEXT_PUBLIC_SUPABASE_URL": "",
-        "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NEXT_PUBLIC_OPENSTEAD_URL": "",
+        "NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -614,7 +614,7 @@
       "dependencies": [
         "react-dropzone",
         "lucide-react",
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -626,14 +626,14 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/react/lib/supabase/client.ts",
+          "path": "registry/default/clients/react/lib/openstead/client.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -648,8 +648,8 @@
       "dependencies": [
         "react-dropzone",
         "lucide-react",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -661,18 +661,18 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/client.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/server.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -687,8 +687,8 @@
       "dependencies": [
         "react-dropzone",
         "lucide-react",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -700,18 +700,18 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -723,8 +723,8 @@
       "registryDependencies": [],
       "dependencies": [
         "lucide-react",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -740,22 +740,22 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/client.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/middleware.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/middleware.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/server.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_OPENSTEAD_URL` and `NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "NEXT_PUBLIC_SUPABASE_URL": "",
-        "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NEXT_PUBLIC_OPENSTEAD_URL": "",
+        "NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -767,7 +767,7 @@
       "registryDependencies": [],
       "dependencies": [
         "lucide-react",
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -783,14 +783,14 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/react/lib/supabase/client.ts",
+          "path": "registry/default/clients/react/lib/openstead/client.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -802,8 +802,8 @@
       "registryDependencies": [],
       "dependencies": [
         "lucide-react",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -819,18 +819,18 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/client.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/server.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -842,8 +842,8 @@
       "registryDependencies": [],
       "dependencies": [
         "lucide-react",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -859,18 +859,18 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -883,8 +883,8 @@
         "avatar"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -900,22 +900,22 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/client.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/middleware.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/middleware.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/server.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_OPENSTEAD_URL` and `NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "NEXT_PUBLIC_SUPABASE_URL": "",
-        "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NEXT_PUBLIC_OPENSTEAD_URL": "",
+        "NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -928,7 +928,7 @@
         "avatar"
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -944,14 +944,14 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/react/lib/supabase/client.ts",
+          "path": "registry/default/clients/react/lib/openstead/client.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -964,8 +964,8 @@
         "avatar"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -981,18 +981,18 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/client.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/server.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1005,8 +1005,8 @@
         "avatar"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1022,18 +1022,18 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1047,8 +1047,8 @@
         "tooltip"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1072,22 +1072,22 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/client.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/middleware.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/middleware.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/server.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_OPENSTEAD_URL` and `NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "NEXT_PUBLIC_SUPABASE_URL": "",
-        "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NEXT_PUBLIC_OPENSTEAD_URL": "",
+        "NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1101,7 +1101,7 @@
         "tooltip"
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1125,14 +1125,14 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/react/lib/supabase/client.ts",
+          "path": "registry/default/clients/react/lib/openstead/client.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1146,8 +1146,8 @@
         "tooltip"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1171,18 +1171,18 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/client.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/server.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1196,8 +1196,8 @@
         "tooltip"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1221,18 +1221,18 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1247,8 +1247,8 @@
       ],
       "dependencies": [
         "lucide-react",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1268,22 +1268,22 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/client.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/middleware.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/middleware.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/server.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_OPENSTEAD_URL` and `NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "NEXT_PUBLIC_SUPABASE_URL": "",
-        "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NEXT_PUBLIC_OPENSTEAD_URL": "",
+        "NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1298,7 +1298,7 @@
       ],
       "dependencies": [
         "lucide-react",
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1318,14 +1318,14 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/react/lib/supabase/client.ts",
+          "path": "registry/default/clients/react/lib/openstead/client.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1340,8 +1340,8 @@
       ],
       "dependencies": [
         "lucide-react",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1361,18 +1361,18 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/client.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/server.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1387,8 +1387,8 @@
       ],
       "dependencies": [
         "lucide-react",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1408,18 +1408,18 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1434,8 +1434,8 @@
         "@supabase-labs/y-supabase@latest",
         "y-protocols@latest",
         "yjs@latest",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1447,22 +1447,22 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/client.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/middleware.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/middleware.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/server.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_OPENSTEAD_URL` and `NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "NEXT_PUBLIC_SUPABASE_URL": "",
-        "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NEXT_PUBLIC_OPENSTEAD_URL": "",
+        "NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1477,7 +1477,7 @@
         "@supabase-labs/y-supabase@latest",
         "y-protocols@latest",
         "yjs@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1489,14 +1489,14 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/clients/react/lib/supabase/client.ts",
+          "path": "registry/default/clients/react/lib/openstead/client.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1511,8 +1511,8 @@
         "@supabase-labs/y-supabase@latest",
         "y-protocols@latest",
         "yjs@latest",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1524,18 +1524,18 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/client.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/server.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1550,8 +1550,8 @@
         "@supabase-labs/y-supabase@latest",
         "y-protocols@latest",
         "yjs@latest",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1563,18 +1563,18 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1588,8 +1588,8 @@
         "@monaco-editor/react@latest",
         "y-monaco@latest",
         "yjs@latest",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1601,22 +1601,22 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/client.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/middleware.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/middleware.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/server.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_OPENSTEAD_URL` and `NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "NEXT_PUBLIC_SUPABASE_URL": "",
-        "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NEXT_PUBLIC_OPENSTEAD_URL": "",
+        "NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1630,7 +1630,7 @@
         "@monaco-editor/react@latest",
         "y-monaco@latest",
         "yjs@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1642,14 +1642,14 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/clients/react/lib/supabase/client.ts",
+          "path": "registry/default/clients/react/lib/openstead/client.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1663,8 +1663,8 @@
         "@monaco-editor/react@latest",
         "y-monaco@latest",
         "yjs@latest",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1676,18 +1676,18 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/client.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/server.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1701,8 +1701,8 @@
         "@monaco-editor/react@latest",
         "y-monaco@latest",
         "yjs@latest",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -1714,18 +1714,18 @@
           "type": "registry:component"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1735,7 +1735,7 @@
       "title": "Infinite Query Hook",
       "description": "React hook for infinite lists, fetching data from Supabase.",
       "dependencies": [
-        "@supabase/supabase-js",
+        "@openstead/client",
         "@supabase/postgrest-js@*"
       ],
       "registryDependencies": [],
@@ -1751,7 +1751,7 @@
       "type": "registry:item",
       "title": "MCP Server",
       "description": "Add a user-scoped MCP server to your product.",
-      "docs": "Disable gateway JWT verification, then deploy the Edge Function. A trusted product backend can call it with the signed-in user's access token. For external clients, install the [OAuth Consent block](https://supabase.com/library/docs/nextjs/oauth-consent), enable OAuth and dynamic registration, and set the Auth Site URL to the consent app. Every call runs through the user's RLS-scoped client. OAuth tokens include `client_id`; product sessions do not, so define policies for both paths. See [MCP authentication](https://supabase.com/docs/guides/auth/oauth-server/mcp-authentication) and [token security](https://supabase.com/docs/guides/auth/oauth-server/token-security).",
+      "docs": "Disable gateway JWT verification, then deploy the Edge Function. A trusted product backend can call it with the signed-in user's access token. For external clients, install the [OAuth Consent block](https://library.openstead.tech/library/docs/nextjs/oauth-consent), enable OAuth and dynamic registration, and set the Auth Site URL to the consent app. Every call runs through the user's RLS-scoped client. OAuth tokens include `client_id`; product sessions do not, so define policies for both paths. See [MCP authentication](https://supabase.com/docs/guides/auth/oauth-server/mcp-authentication) and [token security](https://supabase.com/docs/guides/auth/oauth-server/token-security).",
       "files": [
         {
           "path": "registry/default/blocks/mcp/supabase/functions/mcp/index.ts",
@@ -1800,16 +1800,16 @@
       "type": "registry:block",
       "title": "Headless App for TanStack Start",
       "description": "A backend with an agent as the primary interface, combining auth, OAuth consent, and an MCP server.",
-      "docs": "Follow https://supabase.com/library/docs/tanstack/headless-app for setup. Merge `supabase/config.toml` with existing project settings. Open `/agents` to connect your agent and approve access, then try the example task tools.\n\nYou'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "Follow https://library.openstead.tech/library/docs/tanstack/headless-app for setup. Merge `supabase/config.toml` with existing project settings. Open `/agents` to connect your agent and approve access, then try the example task tools.\n\nYou'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
         "VITE_PRODUCT_NAME": "Your product",
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       },
       "registryDependencies": [
         "button",
-        "https://supabase.com/library/r/password-based-auth-tanstack.json",
-        "https://supabase.com/library/r/oauth-consent-tanstack.json"
+        "https://library.openstead.tech/library/r/password-based-auth-tanstack.json",
+        "https://library.openstead.tech/library/r/oauth-consent-tanstack.json"
       ],
       "files": [
         {
@@ -1881,17 +1881,17 @@
           "target": "~/supabase/functions/mcp/tools/whoami.ts"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ]
     },
     {
@@ -1899,11 +1899,11 @@
       "type": "registry:block",
       "title": "OAuth Consent for Next.js",
       "description": "OAuth 2.1 consent screen and route for an existing authenticated application.",
-      "docs": "After installation, set the following in `supabase/config.toml`. Recent CLI versions already write an `[auth.oauth_server]` section with `enabled = false` — edit that section rather than adding a second one:\n\n```toml\n[auth.oauth_server]\nenabled = true\nauthorization_url_path = \"/oauth/consent\"\n```\n\nYou'll need to set the following environment variables in your project: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "After installation, set the following in `supabase/config.toml`. Recent CLI versions already write an `[auth.oauth_server]` section with `enabled = false` — edit that section rather than adding a second one:\n\n```toml\n[auth.oauth_server]\nenabled = true\nauthorization_url_path = \"/oauth/consent\"\n```\n\nYou'll need to set the following environment variables in your project: `NEXT_PUBLIC_OPENSTEAD_URL` and `NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "registryDependencies": [
         "button",
         "card",
-        "https://supabase.com/library/r/safe-next-path.json"
+        "https://library.openstead.tech/library/r/safe-next-path.json"
       ],
       "files": [
         {
@@ -1920,25 +1920,25 @@
           "target": "app/oauth/consent/page.tsx"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/client.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/middleware.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/middleware.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/server.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "envVars": {
-        "NEXT_PUBLIC_SUPABASE_URL": "",
-        "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NEXT_PUBLIC_OPENSTEAD_URL": "",
+        "NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1946,11 +1946,11 @@
       "type": "registry:block",
       "title": "OAuth Consent for React",
       "description": "OAuth 2.1 consent component for an existing authenticated application.",
-      "docs": "After installation, set the following in `supabase/config.toml`. Recent CLI versions already write an `[auth.oauth_server]` section with `enabled = false` — edit that section rather than adding a second one:\n\n```toml\n[auth.oauth_server]\nenabled = true\nauthorization_url_path = \"/oauth/consent\"\n```\n\nYou'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "After installation, set the following in `supabase/config.toml`. Recent CLI versions already write an `[auth.oauth_server]` section with `enabled = false` — edit that section rather than adding a second one:\n\n```toml\n[auth.oauth_server]\nenabled = true\nauthorization_url_path = \"/oauth/consent\"\n```\n\nYou'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "registryDependencies": [
         "button",
         "card",
-        "https://supabase.com/library/r/safe-next-path.json"
+        "https://library.openstead.tech/library/r/safe-next-path.json"
       ],
       "files": [
         {
@@ -1962,16 +1962,16 @@
           "type": "registry:hook"
         },
         {
-          "path": "registry/default/clients/react/lib/supabase/client.ts",
+          "path": "registry/default/clients/react/lib/openstead/client.ts",
           "type": "registry:lib"
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -1979,11 +1979,11 @@
       "type": "registry:block",
       "title": "OAuth Consent for React Router",
       "description": "OAuth 2.1 consent screen and route for an existing authenticated application.",
-      "docs": "After installation, set the following in `supabase/config.toml`. Recent CLI versions already write an `[auth.oauth_server]` section with `enabled = false` — edit that section rather than adding a second one:\n\n```toml\n[auth.oauth_server]\nenabled = true\nauthorization_url_path = \"/oauth/consent\"\n```\n\nYou'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "After installation, set the following in `supabase/config.toml`. Recent CLI versions already write an `[auth.oauth_server]` section with `enabled = false` — edit that section rather than adding a second one:\n\n```toml\n[auth.oauth_server]\nenabled = true\nauthorization_url_path = \"/oauth/consent\"\n```\n\nYou'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "registryDependencies": [
         "button",
         "card",
-        "https://supabase.com/library/r/safe-next-path.json"
+        "https://library.openstead.tech/library/r/safe-next-path.json"
       ],
       "files": [
         {
@@ -2000,21 +2000,21 @@
           "target": "app/routes/oauth.consent.tsx"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/client.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/server.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -2022,11 +2022,11 @@
       "type": "registry:block",
       "title": "OAuth Consent for TanStack Start",
       "description": "OAuth 2.1 consent screen and route for an existing authenticated application.",
-      "docs": "After installation, set the following in `supabase/config.toml`. Recent CLI versions already write an `[auth.oauth_server]` section with `enabled = false` — edit that section rather than adding a second one:\n\n```toml\n[auth.oauth_server]\nenabled = true\nauthorization_url_path = \"/oauth/consent\"\n```\n\nYou'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "After installation, set the following in `supabase/config.toml`. Recent CLI versions already write an `[auth.oauth_server]` section with `enabled = false` — edit that section rather than adding a second one:\n\n```toml\n[auth.oauth_server]\nenabled = true\nauthorization_url_path = \"/oauth/consent\"\n```\n\nYou'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "registryDependencies": [
         "button",
         "card",
-        "https://supabase.com/library/r/safe-next-path.json"
+        "https://library.openstead.tech/library/r/safe-next-path.json"
       ],
       "files": [
         {
@@ -2043,21 +2043,21 @@
           "target": "routes/oauth/consent.tsx"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
@@ -2077,132 +2077,132 @@
         "zod@latest",
         "@tanstack/db@latest",
         "@tanstack/react-db@latest",
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/client.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/middleware.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/middleware.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/server.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ],
-      "docs": "This block provides TanStack DB integration with Supabase collections. The schemas and collections are generated based on your database schema.\n\nYou'll need to set the following environment variables in your project: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "This block provides TanStack DB integration with Supabase collections. The schemas and collections are generated based on your database schema.\n\nYou'll need to set the following environment variables in your project: `NEXT_PUBLIC_OPENSTEAD_URL` and `NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "NEXT_PUBLIC_SUPABASE_URL": "",
-        "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NEXT_PUBLIC_OPENSTEAD_URL": "",
+        "NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       }
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
-      "name": "supabase-client-nextjs",
+      "name": "openstead-client-nextjs",
       "type": "registry:lib",
       "title": "Supabase Client for Next.js",
       "description": "",
       "registryDependencies": [],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
-      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `NEXT_PUBLIC_OPENSTEAD_URL` and `NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "NEXT_PUBLIC_SUPABASE_URL": "",
-        "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NEXT_PUBLIC_OPENSTEAD_URL": "",
+        "NEXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       },
       "files": [
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/client.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/middleware.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/middleware.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/nextjs/lib/supabase/server.ts",
+          "path": "registry/default/clients/nextjs/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ]
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
-      "name": "supabase-client-react",
+      "name": "openstead-client-react",
       "type": "registry:lib",
       "title": "Supabase Client for React",
       "description": "",
       "registryDependencies": [],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       },
       "files": [
         {
-          "path": "registry/default/clients/react/lib/supabase/client.ts",
+          "path": "registry/default/clients/react/lib/openstead/client.ts",
           "type": "registry:lib"
         }
       ]
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
-      "name": "supabase-client-react-router",
+      "name": "openstead-client-react-router",
       "type": "registry:lib",
       "title": "Supabase Client for React Router",
       "description": "",
       "registryDependencies": [],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       },
       "files": [
         {
-          "path": "registry/default/clients/react-router/lib/supabase/client.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/react-router/lib/supabase/server.ts",
+          "path": "registry/default/clients/react-router/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ]
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
-      "name": "supabase-client-tanstack",
+      "name": "openstead-client-tanstack",
       "type": "registry:lib",
       "title": "Supabase Client for TanStack Start",
       "description": "",
       "registryDependencies": [],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       },
       "files": [
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
-          "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
+          "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
           "type": "registry:lib"
         }
       ]
@@ -2386,23 +2386,23 @@
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
-      "name": "supabase-client-nuxtjs",
+      "name": "openstead-client-nuxtjs",
       "type": "registry:lib",
       "title": "Supabase Client for Nuxt.js",
       "description": "",
       "registryDependencies": [],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
-      "docs": "You'll need to set the following environment variables in your project: `NUXT_PUBLIC_SUPABASE_URL` and `NUXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `NUXT_PUBLIC_OPENSTEAD_URL` and `NUXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "NUXT_PUBLIC_SUPABASE_URL": "",
-        "NUXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": ""
+        "NUXT_PUBLIC_OPENSTEAD_URL": "",
+        "NUXT_PUBLIC_OPENSTEAD_PUBLISHABLE_KEY": ""
       },
       "files": [
         {
-          "path": "lib/supabase/client.ts",
+          "path": "lib/openstead/client.ts",
           "type": "registry:lib"
         },
         {
@@ -2416,30 +2416,30 @@
           "target": "server/api/profile.get.ts"
         },
         {
-          "path": "registry/default/clients/nuxtjs/server/supabase/client.ts",
+          "path": "registry/default/clients/nuxtjs/server/openstead/client.ts",
           "type": "registry:file",
-          "target": "server/supabase/client.ts"
+          "target": "server/openstead/client.ts"
         }
       ]
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
-      "name": "supabase-client-vue",
+      "name": "openstead-client-vue",
       "type": "registry:lib",
       "title": "Supabase Client for Vue",
       "description": "",
       "registryDependencies": [],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ],
-      "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+      "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
       "envVars": {
-        "VITE_SUPABASE_URL": "",
-        "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+        "VITE_OPENSTEAD_URL": "",
+        "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
       },
       "files": [
         {
-          "path": "lib/supabase/client.ts",
+          "path": "lib/openstead/client.ts",
           "type": "registry:lib"
         }
       ]
@@ -2456,8 +2456,8 @@
         "label"
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ],
       "files": [
         {
@@ -2556,7 +2556,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ]
     },
     {
@@ -2576,7 +2576,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ]
     },
     {
@@ -2628,8 +2628,8 @@
         }
       ],
       "dependencies": [
-        "@supabase/ssr@latest",
-        "@supabase/supabase-js@latest"
+        "@openstead/ssr@latest",
+        "@openstead/client@latest"
       ]
     },
     {
@@ -2663,7 +2663,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest",
+        "@openstead/client@latest",
         "@vueuse/core",
         "lucide-vue-next"
       ]
@@ -2699,7 +2699,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest",
+        "@openstead/client@latest",
         "@vueuse/core",
         "lucide-vue-next"
       ]
@@ -2727,7 +2727,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest",
+        "@openstead/client@latest",
         "@vueuse/core",
         "lucide-vue-next"
       ]
@@ -2755,7 +2755,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest",
+        "@openstead/client@latest",
         "@vueuse/core",
         "lucide-vue-next"
       ]
@@ -2786,7 +2786,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ]
     },
     {
@@ -2815,7 +2815,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ]
     },
     {
@@ -2855,7 +2855,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ]
     },
     {
@@ -2895,7 +2895,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest"
+        "@openstead/client@latest"
       ]
     },
     {
@@ -2930,7 +2930,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest",
+        "@openstead/client@latest",
         "lucide-vue-next@latest"
       ]
     },
@@ -2966,7 +2966,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest",
+        "@openstead/client@latest",
         "lucide-vue-next@latest"
       ]
     },
@@ -2983,7 +2983,7 @@
         }
       ],
       "dependencies": [
-        "@supabase/supabase-js@latest",
+        "@openstead/client@latest",
         "@supabase/postgrest-js@*"
       ]
     }

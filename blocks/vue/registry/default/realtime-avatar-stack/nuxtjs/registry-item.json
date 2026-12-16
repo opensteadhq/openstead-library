@@ -31,5 +31,5 @@
       "target": "app/composables/useRealtimePresenceRoom.ts"
     }
   ],
-  "dependencies": ["@supabase/supabase-js@latest"]
+  "dependencies": ["@openstead/client@latest"]
 }

@@ -10,5 +10,5 @@
       "target": "composables/useInfiniteQuery.ts"
     }
   ],
-  "dependencies": ["@supabase/supabase-js@latest", "@supabase/postgrest-js@*"]
+  "dependencies": ["@openstead/client@latest", "@supabase/postgrest-js@*"]
 }

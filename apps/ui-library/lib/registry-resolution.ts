@@ -36,16 +36,16 @@ export function normalizeVueRegistryFiles(files: RegistryFile[]): RegistryFile[]
 
 /** Bare names belong to the CLI's UI registry; only explicit Supabase references are local. */
 export function getFirstPartyDependencyName(dependency: string): string | undefined {
-  const prefix = dependency.startsWith('@supabase/')
-    ? '@supabase/'
-    : dependency.startsWith('https://supabase.com/library/r/')
-      ? 'https://supabase.com/library/r/'
+  const prefix = dependency.startsWith('@openstead/')
+    ? '@openstead/'
+    : dependency.startsWith('https://library.openstead.tech/library/r/')
+      ? 'https://library.openstead.tech/library/r/'
       : undefined
   if (!prefix) return undefined
 
   const name = dependency.slice(prefix.length).replace(/\.json$/, '')
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(name)) {
-    throw new Error(`Invalid Supabase registry dependency "${dependency}"`)
+    throw new Error(`Invalid Openstead registry dependency "${dependency}"`)
   }
   return name
 }
@@ -78,7 +78,7 @@ export type ResolvedRegistryItem = RegistryItem & {
   externalRegistryDependencies: string[]
 }
 
-/** Follow Supabase dependencies only; external UI kits are the installer's responsibility. */
+/** Follow Openstead dependencies only; external UI kits are the installer's responsibility. */
 export function resolveRegistryItem(
   getItem: (name: string) => RegistryItem | undefined,
   name: string

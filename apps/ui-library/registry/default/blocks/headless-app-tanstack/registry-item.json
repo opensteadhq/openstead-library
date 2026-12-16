@@ -3,14 +3,14 @@
   "type": "registry:block",
   "title": "Headless App for TanStack Start",
   "description": "A backend with an agent as the primary interface, combining auth, OAuth consent, and an MCP server.",
-  "docs": "Follow https://supabase.com/library/docs/tanstack/headless-app for setup. Merge `supabase/config.toml` with existing project settings. Open `/agents` to connect your agent and approve access, then try the example task tools.",
+  "docs": "Follow https://library.openstead.tech/library/docs/tanstack/headless-app for setup. Merge `supabase/config.toml` with existing project settings. Open `/agents` to connect your agent and approve access, then try the example task tools.",
   "envVars": {
     "VITE_PRODUCT_NAME": "Your product"
   },
   "registryDependencies": [
     "button",
-    "https://supabase.com/library/r/password-based-auth-tanstack.json",
-    "https://supabase.com/library/r/oauth-consent-tanstack.json"
+    "https://library.openstead.tech/library/r/password-based-auth-tanstack.json",
+    "https://library.openstead.tech/library/r/oauth-consent-tanstack.json"
   ],
   "files": [
     {

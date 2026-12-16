@@ -8,10 +8,10 @@
     "card",
     "input",
     "label",
-    "https://supabase.com/library/r/safe-next-path.json"
+    "https://library.openstead.tech/library/r/safe-next-path.json"
   ],
   "dependencies": [
-    "@supabase/ssr@latest",
+    "@openstead/ssr@latest",
     "@react-router/dev@latest",
     "@react-router/fs-routes@latest"
   ],

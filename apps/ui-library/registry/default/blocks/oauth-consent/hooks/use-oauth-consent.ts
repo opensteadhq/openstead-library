@@ -1,9 +1,9 @@
-import { isAuthSessionMissingError } from '@supabase/supabase-js'
-import type { OAuthAuthorizationDetails } from '@supabase/supabase-js'
+import { isAuthSessionMissingError } from '@openstead/client'
+import type { OAuthAuthorizationDetails } from '@openstead/client'
 import { useCallback, useEffect, useRef, useState } from 'react'
 
 import { safeNextPath } from '@/registry/default/blocks/safe-next-path/lib/safe-next-path'
-import { createClient } from '@/registry/default/clients/nextjs/lib/supabase/client'
+import { createClient } from '@/registry/default/clients/nextjs/lib/openstead/client'
 
 export type OAuthConsentDecision = 'approve' | 'deny'
 

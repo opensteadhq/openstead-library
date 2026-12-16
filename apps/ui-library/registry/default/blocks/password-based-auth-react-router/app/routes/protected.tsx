@@ -1,6 +1,6 @@
 import { redirect, useLoaderData, type LoaderFunctionArgs } from 'react-router'
 
-import { createClient } from '@/registry/default/clients/react-router/lib/supabase/server'
+import { createClient } from '@/registry/default/clients/react-router/lib/openstead/server'
 import { Button } from '@/registry/default/components/ui/button'
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {

@@ -1,6 +1,6 @@
 import { defineEventHandler, sendRedirect } from 'h3'
 
-import { createSupabaseServerClient } from '@/registry/default/clients/nuxtjs/server/supabase/client'
+import { createSupabaseServerClient } from '@/registry/default/clients/nuxtjs/server/openstead/client'
 
 export default defineEventHandler(async (event) => {
   const supabase = createSupabaseServerClient(event)

@@ -10,7 +10,7 @@ const { listGrants, revokeGrant } = vi.hoisted(() => ({
   revokeGrant: vi.fn(),
 }))
 
-vi.mock('@/registry/default/clients/tanstack/lib/supabase/client', () => ({
+vi.mock('@/registry/default/clients/tanstack/lib/openstead/client', () => ({
   createClient: () => ({ auth: { oauth: { listGrants, revokeGrant } } }),
 }))
 

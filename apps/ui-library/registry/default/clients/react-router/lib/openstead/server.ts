@@ -1,11 +1,11 @@
-import { createServerClient, parseCookieHeader, serializeCookieHeader } from '@supabase/ssr'
+import { createServerClient, parseCookieHeader, serializeCookieHeader } from '@openstead/ssr'
 
 export function createClient(request: Request) {
   const headers = new Headers()
 
   const supabase = createServerClient(
-    process.env.VITE_SUPABASE_URL!,
-    process.env.VITE_SUPABASE_PUBLISHABLE_KEY!,
+    process.env.VITE_OPENSTEAD_URL!,
+    process.env.VITE_OPENSTEAD_PUBLISHABLE_KEY!,
     {
       cookies: {
         getAll() {

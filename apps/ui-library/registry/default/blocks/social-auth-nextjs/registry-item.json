@@ -3,8 +3,8 @@
   "type": "registry:block",
   "title": "Social Auth flow for Nextjs and Supabase",
   "description": "Social Auth flow for Nextjs and Supabase",
-  "registryDependencies": ["button", "card", "https://supabase.com/library/r/safe-next-path.json"],
-  "dependencies": ["@supabase/ssr@latest", "@supabase/supabase-js@latest"],
+  "registryDependencies": ["button", "card", "https://library.openstead.tech/library/r/safe-next-path.json"],
+  "dependencies": ["@openstead/ssr@latest", "@openstead/client@latest"],
   "files": [
     {
       "path": "registry/default/blocks/social-auth-nextjs/app/auth/login/page.tsx",

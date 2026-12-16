@@ -1,7 +1,7 @@
-import type { OAuthGrant } from '@supabase/supabase-js'
+import type { OAuthGrant } from '@openstead/client'
 import { useCallback, useEffect, useRef, useState } from 'react'
 
-import { createClient } from '@/registry/default/clients/tanstack/lib/supabase/client'
+import { createClient } from '@/registry/default/clients/tanstack/lib/openstead/client'
 
 // Revocation invalidates refresh tokens. Already-issued access tokens can still
 // be accepted by the MCP server until they expire.

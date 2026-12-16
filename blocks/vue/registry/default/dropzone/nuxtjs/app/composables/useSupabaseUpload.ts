@@ -2,7 +2,7 @@ import { useDropZone } from '@vueuse/core'
 import { computed, onUnmounted, ref, watch } from 'vue'
 
 // @ts-ignore
-import { createClient } from '@/lib/supabase/client'
+import { createClient } from '@/lib/openstead/client'
 
 const supabase = createClient()
 

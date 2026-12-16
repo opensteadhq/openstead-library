@@ -49,13 +49,13 @@ describe('registry composition and resolution', () => {
     const items = [
       item('root', {
         registryDependencies: [
-          '@supabase/first',
-          'https://supabase.com/library/r/second.json',
+          '@openstead/first',
+          'https://library.openstead.tech/library/r/second.json',
           'button',
         ],
       }),
-      item('first', { registryDependencies: ['@supabase/shared', 'card'] }),
-      item('second', { registryDependencies: ['@supabase/shared', 'button'] }),
+      item('first', { registryDependencies: ['@openstead/shared', 'card'] }),
+      item('second', { registryDependencies: ['@openstead/shared', 'button'] }),
       item('shared'),
     ]
     const before = JSON.stringify(items)
@@ -72,15 +72,15 @@ describe('registry composition and resolution', () => {
   it('fails with context for missing local dependencies and cycles', () => {
     expect(() =>
       resolveRegistryItem(
-        lookup([item('root', { registryDependencies: ['@supabase/missing'] })]),
+        lookup([item('root', { registryDependencies: ['@openstead/missing'] })]),
         'root'
       )
     ).toThrow(/"root" references missing dependency "missing"/)
     expect(() =>
       resolveRegistryItem(
         lookup([
-          item('root', { registryDependencies: ['@supabase/child'] }),
-          item('child', { registryDependencies: ['@supabase/root'] }),
+          item('root', { registryDependencies: ['@openstead/child'] }),
+          item('child', { registryDependencies: ['@openstead/root'] }),
         ]),
         'root'
       )
@@ -97,7 +97,7 @@ describe('registry composition and resolution', () => {
     )
     expect(() =>
       resolveRegistryItem(
-        lookup([item('root', { registryDependencies: ['@supabase/dependency'] }), conflicting]),
+        lookup([item('root', { registryDependencies: ['@openstead/dependency'] }), conflicting]),
         'root'
       )
     ).toThrow(/conflicting destination "lib\/root.ts"/)
@@ -109,9 +109,9 @@ describe('registry composition and resolution', () => {
     )
     expect(
       getInstalledPath({
-        path: 'node_modules/@supabase/vue-blocks/registry/default/clients/vue/lib/supabase/client.ts',
+        path: 'node_modules/@supabase/vue-blocks/registry/default/clients/vue/lib/openstead/client.ts',
       })
-    ).toBe('lib/supabase/client.ts')
+    ).toBe('lib/openstead/client.ts')
     expect(getInstalledPath({ path: 'some/source.ts', target: './app/client.ts' })).toBe(
       'app/client.ts'
     )
@@ -128,10 +128,10 @@ describe('registry composition and resolution', () => {
   })
 
   it('normalizes Vue library source paths for alias-aware installation without overriding targets', () => {
-    const source = registry.items.find((item) => item.name === 'supabase-client-nuxtjs')!
+    const source = registry.items.find((item) => item.name === 'openstead-client-nuxtjs')!
     const before = JSON.stringify(source.files)
     const files = normalizeVueRegistryFiles(source.files ?? [])
-    expect(files[0].path).toBe('lib/supabase/client.ts')
+    expect(files[0].path).toBe('lib/openstead/client.ts')
     expect(files[0].target).toBeUndefined()
     expect(files.slice(1)).toEqual(source.files?.slice(1))
     expect(JSON.stringify(source.files)).toBe(before)
@@ -145,6 +145,9 @@ describe('registry composition and resolution', () => {
       resolveRegistryItem(getItem, definition.name)
     }
     const auth = resolveRegistryItem(getItem, 'password-based-auth-nextjs')
+    expect(auth.dependencies).toContain('@openstead/client@latest')
+    expect(auth.dependencies).toContain('@openstead/ssr@latest')
+    expect(auth.dependencies?.some((dependency) => dependency.startsWith('@supabase/'))).toBe(false)
     expect(auth.files.some((file) => getInstalledPath(file) === 'lib/safe-next-path.ts')).toBe(true)
     const tree = generateRegistryTree(
       new URL('../public/r/password-based-auth-nextjs.json', import.meta.url).pathname
@@ -167,7 +170,7 @@ describe('registry composition and resolution', () => {
     )
     writeFileSync(
       registryPath,
-      JSON.stringify(item('root', { registryDependencies: ['@supabase/child'] }))
+      JSON.stringify(item('root', { registryDependencies: ['@openstead/child'] }))
     )
     expect(() => generateRegistryTree(registryPath)).toThrow(
       /Registry item "root" references missing dependency "child"/

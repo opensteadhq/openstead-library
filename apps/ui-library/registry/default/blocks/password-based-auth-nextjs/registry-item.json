@@ -8,9 +8,9 @@
     "card",
     "input",
     "label",
-    "https://supabase.com/library/r/safe-next-path.json"
+    "https://library.openstead.tech/library/r/safe-next-path.json"
   ],
-  "dependencies": ["@supabase/ssr@latest", "@supabase/supabase-js@latest"],
+  "dependencies": ["@openstead/ssr@latest", "@openstead/client@latest"],
   "files": [
     {
       "path": "registry/default/blocks/password-based-auth-nextjs/app/auth/login/page.tsx",

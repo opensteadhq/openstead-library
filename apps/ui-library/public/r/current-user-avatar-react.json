@@ -4,7 +4,7 @@
   "title": "Current User Avatar",
   "description": "Component which renders the current user's avatar.",
   "dependencies": [
-    "@supabase/supabase-js@latest"
+    "@openstead/client@latest"
   ],
   "registryDependencies": [
     "avatar"
@@ -17,24 +17,24 @@
     },
     {
       "path": "registry/default/blocks/current-user-avatar/hooks/use-current-user-name.ts",
-      "content": "import { useEffect, useState } from 'react'\n\nimport { createClient } from '@/registry/default/clients/react/lib/supabase/client'\n\nexport const useCurrentUserName = () => {\n  const [name, setName] = useState<string | null>(null)\n\n  useEffect(() => {\n    const fetchProfileName = async () => {\n      const { data, error } = await createClient().auth.getSession()\n      if (error) {\n        console.error(error)\n      }\n\n      setName(data.session?.user.user_metadata.full_name ?? '?')\n    }\n\n    fetchProfileName()\n  }, [])\n\n  return name || '?'\n}\n",
+      "content": "import { useEffect, useState } from 'react'\n\nimport { createClient } from '@/registry/default/clients/react/lib/openstead/client'\n\nexport const useCurrentUserName = () => {\n  const [name, setName] = useState<string | null>(null)\n\n  useEffect(() => {\n    const fetchProfileName = async () => {\n      const { data, error } = await createClient().auth.getSession()\n      if (error) {\n        console.error(error)\n      }\n\n      setName(data.session?.user.user_metadata.full_name ?? '?')\n    }\n\n    fetchProfileName()\n  }, [])\n\n  return name || '?'\n}\n",
       "type": "registry:hook"
     },
     {
       "path": "registry/default/blocks/current-user-avatar/hooks/use-current-user-image.ts",
-      "content": "import { useEffect, useState } from 'react'\n\nimport { createClient } from '@/registry/default/clients/react/lib/supabase/client'\n\nexport const useCurrentUserImage = () => {\n  const [image, setImage] = useState<string | null>(null)\n\n  useEffect(() => {\n    const fetchUserImage = async () => {\n      const { data, error } = await createClient().auth.getSession()\n      if (error) {\n        console.error(error)\n      }\n\n      setImage(data.session?.user.user_metadata.avatar_url ?? null)\n    }\n    fetchUserImage()\n  }, [])\n\n  return image\n}\n",
+      "content": "import { useEffect, useState } from 'react'\n\nimport { createClient } from '@/registry/default/clients/react/lib/openstead/client'\n\nexport const useCurrentUserImage = () => {\n  const [image, setImage] = useState<string | null>(null)\n\n  useEffect(() => {\n    const fetchUserImage = async () => {\n      const { data, error } = await createClient().auth.getSession()\n      if (error) {\n        console.error(error)\n      }\n\n      setImage(data.session?.user.user_metadata.avatar_url ?? null)\n    }\n    fetchUserImage()\n  }, [])\n\n  return image\n}\n",
       "type": "registry:hook"
     },
     {
-      "path": "registry/default/clients/react/lib/supabase/client.ts",
-      "content": "import { createClient as createSupabaseClient } from '@supabase/supabase-js'\n\nexport function createClient() {\n  return createSupabaseClient(\n    import.meta.env.VITE_SUPABASE_URL!,\n    import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY!\n  )\n}\n",
+      "path": "registry/default/clients/react/lib/openstead/client.ts",
+      "content": "import { createClient as createSupabaseClient } from '@openstead/client'\n\nexport function createClient() {\n  return createSupabaseClient(\n    import.meta.env.VITE_OPENSTEAD_URL!,\n    import.meta.env.VITE_OPENSTEAD_PUBLISHABLE_KEY!\n  )\n}\n",
       "type": "registry:lib"
     }
   ],
   "envVars": {
-    "VITE_SUPABASE_URL": "",
-    "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+    "VITE_OPENSTEAD_URL": "",
+    "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
   },
-  "docs": "You'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+  "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
   "type": "registry:component"
 }

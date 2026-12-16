@@ -1746,6 +1746,12 @@ importers:
       '@monaco-editor/react':
         specifier: 'catalog:'
         version: 4.8.0-rc.3(monaco-editor@0.52.2)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@openstead/client':
+        specifier: 0.1.0
+        version: 0.1.0(@opentelemetry/api@1.9.1)
+      '@openstead/ssr':
+        specifier: 0.1.0
+        version: 0.1.0(@opentelemetry/api@1.9.1)
       '@supabase-labs/y-supabase':
         specifier: 0.1.0
         version: 0.1.0(@opentelemetry/api@1.9.1)
@@ -2330,6 +2336,12 @@ importers:
 
   blocks/vue:
     dependencies:
+      '@openstead/client':
+        specifier: 0.1.0
+        version: 0.1.0(@opentelemetry/api@1.9.1)
+      '@openstead/ssr':
+        specifier: 0.1.0
+        version: 0.1.0(@opentelemetry/api@1.9.1)
       '@supabase/postgrest-js':
         specifier: 'catalog:'
         version: 2.120.1
@@ -6622,6 +6634,12 @@ packages:
   '@open-draft/until@2.1.0':
     resolution: {integrity: sha512-U69T3ItWHvLwGg5eJ0n3I62nWuE6ilHlmz7zM0npLBRvPRd7e6NYmg54vvRtP5mZG7kZqZCFVdsTWo7BPtBujg==}
 
+  '@openstead/client@0.1.0':
+    resolution: {integrity: sha512-jkN2yt6J5cCQxekKtcf3PRtsZD/w/R3KZ2JMip8Isq0h3kdzzJ+/Pz4sVL0yDEMCz61ws2LCZ/FXxB8wNh7o5g==}
+
+  '@openstead/ssr@0.1.0':
+    resolution: {integrity: sha512-2E82FfFY9bI//fgxBWeeB6/8GDSX+4d7BZhXhxe4yF8Wo1kP/yAw2EMAu5SDDyf0UWsp+81eVDjUhJSsQFxM/A==}
+
   '@opentelemetry/api-logs@0.220.0':
     resolution: {integrity: sha512-CmVa4ImJ+ynfrPMNaAXHET6Bhb44SwzmfyVJFq9ni2jgXJR/l7C6gfVFddNmHP+ZOkP9cf4f9DBe68qVLTHc9w==}
     engines: {node: '>=8.0.0'}
@@ -9434,6 +9452,10 @@ packages:
   '@supabase-labs/y-supabase@0.1.0':
     resolution: {integrity: sha512-1ItaKbcImgy7ueYfJcyVYihqCKi9RAee9MKBV8wcCqSMNsrWvw4ibhW8ai91kWsewsiWzIDXVPONgcUcxagk9g==}
 
+  '@supabase/auth-js@2.120.0':
+    resolution: {integrity: sha512-gORJ9uYl2pmREaLi54wGWeFisPibvbYPEzMrzH1DKbdGBDiDRJ1Us0nVGkwCBQ9xt24ETD5TO+3tjKHaVNd2Gg==}
+    engines: {node: '>=22.0.0'}
+
   '@supabase/auth-js@2.120.1':
     resolution: {integrity: sha512-2JxJ/DYBORUZIJEaYjjsMqQ9Z8lwD0sok/r9ytrbr6LQ4P2KwQ7mwFYaBrFzX5hdxNu3Lj6ifBNg3ZhfIej/oQ==}
     engines: {node: '>=22.0.0'}
@@ -9508,6 +9530,10 @@ packages:
       '@effect/platform-node':
         optional: true
 
+  '@supabase/functions-js@2.120.0':
+    resolution: {integrity: sha512-67++k8ZFik1Yg4101cuCJ0hrYKyFMZTjUaqrq+l2fFk1EEfeyiBkiTBeGjSEvJKp+3PtNsFT6YuXFIElHSRp+w==}
+    engines: {node: '>=22.0.0'}
+
   '@supabase/functions-js@2.120.1':
     resolution: {integrity: sha512-2kbHzFA9u3ej7ftMuwgUwF2vpvS9cv7TbkCOyg2wc9YV5GBNK1+TEgJLUBEYzG5ngK2eDrvCLw1t7JqeamTJTA==}
     engines: {node: '>=22.0.0'}
@@ -9531,8 +9557,16 @@ packages:
   '@supabase/phoenix@0.4.5':
     resolution: {integrity: sha512-aAn9H9ovVyeApKy11OWOrrOGq8DV68yWeH4ud2lN9fzn4aO8Zb5GLL9m1pUg9nLqIcT+ZDfAcsZe0E/nqdv2lw==}
 
+  '@supabase/postgrest-js@2.120.0':
+    resolution: {integrity: sha512-ApkAXcTuDEFqbOqHt0hjxvK/+bp7uUJ11xoDJeeoVpMmGy//O9+ubeFQIboo0aV8q32QU6IhChNB8g2WGVrMBw==}
+    engines: {node: '>=22.0.0'}
+
   '@supabase/postgrest-js@2.120.1':
     resolution: {integrity: sha512-gNnww2GGW1afU7EYnsKjtXaVJCQmQ6Rx759JtuBxRcvEpCU4YLGWzk4TBIVI69VxmHkPrJXlPmTzdc/iYwb/fQ==}
+    engines: {node: '>=22.0.0'}
+
+  '@supabase/realtime-js@2.120.0':
+    resolution: {integrity: sha512-7cR0pLGlc4hVNROTNeF0WidA+s/UgHKDqADY0fYdCif2rhQxkPmLYIwFnStkI+l9F4tbK+8LX0lsI671a/97Mw==}
     engines: {node: '>=22.0.0'}
 
   '@supabase/realtime-js@2.120.1':
@@ -9550,9 +9584,22 @@ packages:
     peerDependencies:
       '@supabase/supabase-js': ^2.114.0
 
+  '@supabase/storage-js@2.120.0':
+    resolution: {integrity: sha512-NzjmKCVs8WLrvxCoNM1ubIdxT1rOv3X9CtBp3u6/FhhFxJfbGEd56Z92LyfurBcGRv5avVgrnO4O8hS1tL7UNw==}
+    engines: {node: '>=22.0.0'}
+
   '@supabase/storage-js@2.120.1':
     resolution: {integrity: sha512-4b/uT6Unn563SSbgwgZEPyEjpPaEQWZpcsk6eqIpQB5D7arN2k1472rfIQ5Qj/SkWvX+dqpqoC8W8x9d7NAf9A==}
     engines: {node: '>=22.0.0'}
+
+  '@supabase/supabase-js@2.120.0':
+    resolution: {integrity: sha512-OYTEJXaNElU3rx1lyIIsaA2kiGGN0yKDCWRhoYfL528hHyHAjiHaQw8Hulte+xRTaUkYLOCs2USyaGiL9xgRlA==}
+    engines: {node: '>=22.0.0'}
+    peerDependencies:
+      '@opentelemetry/api': '>=1.0.0'
+    peerDependenciesMeta:
+      '@opentelemetry/api':
+        optional: true
 
   '@supabase/supabase-js@2.120.1':
     resolution: {integrity: sha512-l1a9R/CWyEzjoxhEiYOr80RnX2znPHOZBJetxDjOV/CqJx+O0KPLXY9plsahFL7rs0OgNYQB4gOfijDAL7x9QQ==}
@@ -23456,6 +23503,19 @@ snapshots:
 
   '@open-draft/until@2.1.0': {}
 
+  '@openstead/client@0.1.0(@opentelemetry/api@1.9.1)':
+    dependencies:
+      '@supabase/supabase-js': 2.120.0(@opentelemetry/api@1.9.1)
+    transitivePeerDependencies:
+      - '@opentelemetry/api'
+
+  '@openstead/ssr@0.1.0(@opentelemetry/api@1.9.1)':
+    dependencies:
+      '@supabase/ssr': 0.12.7(@supabase/supabase-js@2.120.0(@opentelemetry/api@1.9.1))
+      '@supabase/supabase-js': 2.120.0(@opentelemetry/api@1.9.1)
+    transitivePeerDependencies:
+      - '@opentelemetry/api'
+
   '@opentelemetry/api-logs@0.220.0':
     dependencies:
       '@opentelemetry/api': 1.9.1
@@ -26065,6 +26125,10 @@ snapshots:
     transitivePeerDependencies:
       - '@opentelemetry/api'
 
+  '@supabase/auth-js@2.120.0':
+    dependencies:
+      tslib: 2.8.1
+
   '@supabase/auth-js@2.120.1':
     dependencies:
       tslib: 2.8.1
@@ -26112,6 +26176,10 @@ snapshots:
     transitivePeerDependencies:
       - babel-plugin-macros
 
+  '@supabase/functions-js@2.120.0':
+    dependencies:
+      tslib: 2.8.1
+
   '@supabase/functions-js@2.120.1':
     dependencies:
       tslib: 2.8.1
@@ -26137,8 +26205,17 @@ snapshots:
 
   '@supabase/phoenix@0.4.5': {}
 
+  '@supabase/postgrest-js@2.120.0':
+    dependencies:
+      tslib: 2.8.1
+
   '@supabase/postgrest-js@2.120.1':
     dependencies:
+      tslib: 2.8.1
+
+  '@supabase/realtime-js@2.120.0':
+    dependencies:
+      '@supabase/phoenix': 0.4.5
       tslib: 2.8.1
 
   '@supabase/realtime-js@2.120.1':
@@ -26154,15 +26231,35 @@ snapshots:
       '@supabase/pg-parser': 0.1.7
       prettier: 3.9.9
 
+  '@supabase/ssr@0.12.7(@supabase/supabase-js@2.120.0(@opentelemetry/api@1.9.1))':
+    dependencies:
+      '@supabase/supabase-js': 2.120.0(@opentelemetry/api@1.9.1)
+      cookie: 1.0.2
+
   '@supabase/ssr@0.12.7(@supabase/supabase-js@2.120.1(@opentelemetry/api@1.9.1))':
     dependencies:
       '@supabase/supabase-js': 2.120.1(@opentelemetry/api@1.9.1)
       cookie: 1.0.2
 
+  '@supabase/storage-js@2.120.0':
+    dependencies:
+      iceberg-js: 0.8.1
+      tslib: 2.8.1
+
   '@supabase/storage-js@2.120.1':
     dependencies:
       iceberg-js: 0.8.1
       tslib: 2.8.1
+
+  '@supabase/supabase-js@2.120.0(@opentelemetry/api@1.9.1)':
+    dependencies:
+      '@supabase/auth-js': 2.120.0
+      '@supabase/functions-js': 2.120.0
+      '@supabase/postgrest-js': 2.120.0
+      '@supabase/realtime-js': 2.120.0
+      '@supabase/storage-js': 2.120.0
+    optionalDependencies:
+      '@opentelemetry/api': 1.9.1
 
   '@supabase/supabase-js@2.120.1(@opentelemetry/api@1.9.1)':
     dependencies:

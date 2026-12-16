@@ -1,9 +1,9 @@
 import { PostgrestQueryBuilder, type PostgrestClientOptions } from '@supabase/postgrest-js'
-import { type SupabaseClient } from '@supabase/supabase-js'
+import { type SupabaseClient } from '@openstead/client'
 import { computed, onMounted, reactive, toRefs, watch } from 'vue'
 
 // @ts-ignore
-import { createClient } from '@/lib/supabase/client'
+import { createClient } from '@/lib/openstead/client'
 
 const supabase = createClient()
 

@@ -4,13 +4,13 @@
   "title": "Headless App for TanStack Start",
   "description": "A backend with an agent as the primary interface, combining auth, OAuth consent, and an MCP server.",
   "dependencies": [
-    "@supabase/ssr@latest",
-    "@supabase/supabase-js@latest"
+    "@openstead/ssr@latest",
+    "@openstead/client@latest"
   ],
   "registryDependencies": [
     "button",
-    "https://supabase.com/library/r/password-based-auth-tanstack.json",
-    "https://supabase.com/library/r/oauth-consent-tanstack.json"
+    "https://library.openstead.tech/library/r/password-based-auth-tanstack.json",
+    "https://library.openstead.tech/library/r/oauth-consent-tanstack.json"
   ],
   "files": [
     {
@@ -27,7 +27,7 @@
     },
     {
       "path": "registry/default/blocks/headless-app-tanstack/routes/_protected/agents.tsx",
-      "content": "/// <reference types=\"vite/types/importMeta.d.ts\" />\nimport { createFileRoute } from '@tanstack/react-router'\n\nimport { ConnectedAgents } from '@/registry/default/blocks/headless-app-tanstack/components/connected-agents'\n\nconst PRODUCT_NAME = import.meta.env.VITE_PRODUCT_NAME?.trim() || 'Your product'\nconst MCP_SERVER_URL = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/mcp`\n\n// Nested under _protected, so the layout route redirects signed-out visitors\n// before this renders.\nexport const Route = createFileRoute('/_protected/agents')({\n  component: AgentsPage,\n})\n\nfunction AgentsPage() {\n  return (\n    <main className=\"flex min-h-svh items-center justify-center p-6 md:p-10\">\n      <ConnectedAgents\n        className=\"w-full max-w-lg\"\n        mcpServerUrl={MCP_SERVER_URL}\n        productName={PRODUCT_NAME}\n      />\n    </main>\n  )\n}\n",
+      "content": "/// <reference types=\"vite/types/importMeta.d.ts\" />\nimport { createFileRoute } from '@tanstack/react-router'\n\nimport { ConnectedAgents } from '@/registry/default/blocks/headless-app-tanstack/components/connected-agents'\n\nconst PRODUCT_NAME = import.meta.env.VITE_PRODUCT_NAME?.trim() || 'Your product'\nconst MCP_SERVER_URL = `${import.meta.env.VITE_OPENSTEAD_URL}/functions/v1/mcp`\n\n// Nested under _protected, so the layout route redirects signed-out visitors\n// before this renders.\nexport const Route = createFileRoute('/_protected/agents')({\n  component: AgentsPage,\n})\n\nfunction AgentsPage() {\n  return (\n    <main className=\"flex min-h-svh items-center justify-center p-6 md:p-10\">\n      <ConnectedAgents\n        className=\"w-full max-w-lg\"\n        mcpServerUrl={MCP_SERVER_URL}\n        productName={PRODUCT_NAME}\n      />\n    </main>\n  )\n}\n",
       "type": "registry:file",
       "target": "routes/_protected/agents.tsx"
     },
@@ -38,7 +38,7 @@
     },
     {
       "path": "registry/default/blocks/headless-app-tanstack/hooks/use-oauth-grants.ts",
-      "content": "import type { OAuthGrant } from '@supabase/supabase-js'\nimport { useCallback, useEffect, useRef, useState } from 'react'\n\nimport { createClient } from '@/registry/default/clients/tanstack/lib/supabase/client'\n\n// Revocation invalidates refresh tokens. Already-issued access tokens can still\n// be accepted by the MCP server until they expire.\nconst useOAuthGrants = () => {\n  const [grants, setGrants] = useState<OAuthGrant[] | null>(null)\n  const [error, setError] = useState<string | null>(null)\n  const [isLoading, setIsLoading] = useState(true)\n  const [revokingClientId, setRevokingClientId] = useState<string | null>(null)\n  const mounted = useRef(false)\n  const requestId = useRef(0)\n  const isRevoking = useRef(false)\n\n  const refresh = useCallback(async () => {\n    if (!mounted.current || isRevoking.current) return\n    const id = ++requestId.current\n    setIsLoading(true)\n    setError(null)\n\n    try {\n      const { data, error } = await createClient().auth.oauth.listGrants()\n      if (error) throw error\n      if (mounted.current && id === requestId.current) setGrants(data)\n    } catch (error) {\n      if (mounted.current && id === requestId.current) {\n        setError(\n          `Unable to load connected agents. ${error instanceof Error ? error.message : 'Try refreshing the list.'}`\n        )\n      }\n    } finally {\n      if (mounted.current && id === requestId.current) setIsLoading(false)\n    }\n  }, [])\n\n  useEffect(() => {\n    mounted.current = true\n    const onFocus = () => void refresh()\n    void refresh()\n    window.addEventListener('focus', onFocus)\n    return () => {\n      mounted.current = false\n      window.removeEventListener('focus', onFocus)\n    }\n  }, [refresh])\n\n  const revoke = useCallback(async (clientId: string) => {\n    if (!mounted.current || isRevoking.current) return\n    isRevoking.current = true\n    // A list request started before revocation must not restore the removed grant.\n    const id = ++requestId.current\n    setIsLoading(false)\n    setRevokingClientId(clientId)\n    setError(null)\n\n    try {\n      const { error } = await createClient().auth.oauth.revokeGrant({ clientId })\n      if (error) throw error\n      if (mounted.current && id === requestId.current) {\n        setGrants((current) => current?.filter((grant) => grant.client.id !== clientId) ?? null)\n      }\n    } catch (error) {\n      if (mounted.current && id === requestId.current) {\n        setError(\n          `Unable to revoke access. ${error instanceof Error ? error.message : 'Try revoking access again.'}`\n        )\n      }\n    } finally {\n      isRevoking.current = false\n      if (mounted.current && id === requestId.current) setRevokingClientId(null)\n    }\n  }, [])\n\n  return { grants, error, isLoading, revokingClientId, refresh, revoke }\n}\n\ntype UseOAuthGrantsReturn = ReturnType<typeof useOAuthGrants>\n\nexport { useOAuthGrants, type OAuthGrant, type UseOAuthGrantsReturn }\n",
+      "content": "import type { OAuthGrant } from '@openstead/client'\nimport { useCallback, useEffect, useRef, useState } from 'react'\n\nimport { createClient } from '@/registry/default/clients/tanstack/lib/openstead/client'\n\n// Revocation invalidates refresh tokens. Already-issued access tokens can still\n// be accepted by the MCP server until they expire.\nconst useOAuthGrants = () => {\n  const [grants, setGrants] = useState<OAuthGrant[] | null>(null)\n  const [error, setError] = useState<string | null>(null)\n  const [isLoading, setIsLoading] = useState(true)\n  const [revokingClientId, setRevokingClientId] = useState<string | null>(null)\n  const mounted = useRef(false)\n  const requestId = useRef(0)\n  const isRevoking = useRef(false)\n\n  const refresh = useCallback(async () => {\n    if (!mounted.current || isRevoking.current) return\n    const id = ++requestId.current\n    setIsLoading(true)\n    setError(null)\n\n    try {\n      const { data, error } = await createClient().auth.oauth.listGrants()\n      if (error) throw error\n      if (mounted.current && id === requestId.current) setGrants(data)\n    } catch (error) {\n      if (mounted.current && id === requestId.current) {\n        setError(\n          `Unable to load connected agents. ${error instanceof Error ? error.message : 'Try refreshing the list.'}`\n        )\n      }\n    } finally {\n      if (mounted.current && id === requestId.current) setIsLoading(false)\n    }\n  }, [])\n\n  useEffect(() => {\n    mounted.current = true\n    const onFocus = () => void refresh()\n    void refresh()\n    window.addEventListener('focus', onFocus)\n    return () => {\n      mounted.current = false\n      window.removeEventListener('focus', onFocus)\n    }\n  }, [refresh])\n\n  const revoke = useCallback(async (clientId: string) => {\n    if (!mounted.current || isRevoking.current) return\n    isRevoking.current = true\n    // A list request started before revocation must not restore the removed grant.\n    const id = ++requestId.current\n    setIsLoading(false)\n    setRevokingClientId(clientId)\n    setError(null)\n\n    try {\n      const { error } = await createClient().auth.oauth.revokeGrant({ clientId })\n      if (error) throw error\n      if (mounted.current && id === requestId.current) {\n        setGrants((current) => current?.filter((grant) => grant.client.id !== clientId) ?? null)\n      }\n    } catch (error) {\n      if (mounted.current && id === requestId.current) {\n        setError(\n          `Unable to revoke access. ${error instanceof Error ? error.message : 'Try revoking access again.'}`\n        )\n      }\n    } finally {\n      isRevoking.current = false\n      if (mounted.current && id === requestId.current) setRevokingClientId(null)\n    }\n  }, [])\n\n  return { grants, error, isLoading, revokingClientId, refresh, revoke }\n}\n\ntype UseOAuthGrantsReturn = ReturnType<typeof useOAuthGrants>\n\nexport { useOAuthGrants, type OAuthGrant, type UseOAuthGrantsReturn }\n",
       "type": "registry:hook"
     },
     {
@@ -79,7 +79,7 @@
     },
     {
       "path": "registry/default/blocks/mcp/supabase/functions/mcp/tools/types.ts",
-      "content": "import type { SupabaseContext } from 'npm:@supabase/server@1'\nimport type { SupabaseClient } from 'npm:@supabase/supabase-js@2.108.2'\n\n// Only expose the user-scoped client and verified identity to tools. Keeping\n// supabaseAdmin out of this type makes bypassing RLS an explicit design choice.\nexport type ToolContext = {\n  supabase: SupabaseClient\n  userClaims: NonNullable<SupabaseContext['userClaims']>\n  jwtClaims: NonNullable<SupabaseContext['jwtClaims']>\n}\n",
+      "content": "import type { SupabaseContext } from 'npm:@supabase/server@1'\nimport type { SupabaseClient } from 'npm:@openstead/client@2.108.2'\n\n// Only expose the user-scoped client and verified identity to tools. Keeping\n// supabaseAdmin out of this type makes bypassing RLS an explicit design choice.\nexport type ToolContext = {\n  supabase: SupabaseClient\n  userClaims: NonNullable<SupabaseContext['userClaims']>\n  jwtClaims: NonNullable<SupabaseContext['jwtClaims']>\n}\n",
       "type": "registry:file",
       "target": "~/supabase/functions/mcp/tools/types.ts"
     },
@@ -96,21 +96,21 @@
       "target": "~/supabase/functions/mcp/tools/whoami.ts"
     },
     {
-      "path": "registry/default/clients/tanstack/lib/supabase/client.ts",
-      "content": "/// <reference types=\"vite/types/importMeta.d.ts\" />\nimport { createBrowserClient } from '@supabase/ssr'\n\nexport function createClient() {\n  return createBrowserClient(\n    import.meta.env.VITE_SUPABASE_URL!,\n    import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY!\n  )\n}\n",
+      "path": "registry/default/clients/tanstack/lib/openstead/client.ts",
+      "content": "/// <reference types=\"vite/types/importMeta.d.ts\" />\nimport { createBrowserClient } from '@openstead/ssr'\n\nexport function createClient() {\n  return createBrowserClient(\n    import.meta.env.VITE_OPENSTEAD_URL!,\n    import.meta.env.VITE_OPENSTEAD_PUBLISHABLE_KEY!\n  )\n}\n",
       "type": "registry:lib"
     },
     {
-      "path": "registry/default/clients/tanstack/lib/supabase/server.ts",
-      "content": "import { createServerClient } from '@supabase/ssr'\nimport { getCookies, setCookie } from '@tanstack/react-start/server'\n\nexport function createClient() {\n  return createServerClient(\n    process.env.VITE_SUPABASE_URL!,\n    process.env.VITE_SUPABASE_PUBLISHABLE_KEY!,\n    {\n      cookies: {\n        getAll() {\n          return Object.entries(getCookies()).map(\n            ([name, value]) =>\n              ({\n                name,\n                value,\n              }) as { name: string; value: string }\n          )\n        },\n        setAll(cookies) {\n          cookies.forEach((cookie) => {\n            setCookie(cookie.name, cookie.value)\n          })\n        },\n      },\n    }\n  )\n}\n",
+      "path": "registry/default/clients/tanstack/lib/openstead/server.ts",
+      "content": "import { createServerClient } from '@openstead/ssr'\nimport { getCookies, setCookie } from '@tanstack/react-start/server'\n\nexport function createClient() {\n  return createServerClient(\n    process.env.VITE_OPENSTEAD_URL!,\n    process.env.VITE_OPENSTEAD_PUBLISHABLE_KEY!,\n    {\n      cookies: {\n        getAll() {\n          return Object.entries(getCookies()).map(\n            ([name, value]) =>\n              ({\n                name,\n                value,\n              }) as { name: string; value: string }\n          )\n        },\n        setAll(cookies) {\n          cookies.forEach((cookie) => {\n            setCookie(cookie.name, cookie.value)\n          })\n        },\n      },\n    }\n  )\n}\n",
       "type": "registry:lib"
     }
   ],
   "envVars": {
     "VITE_PRODUCT_NAME": "Your product",
-    "VITE_SUPABASE_URL": "",
-    "VITE_SUPABASE_PUBLISHABLE_KEY": ""
+    "VITE_OPENSTEAD_URL": "",
+    "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
   },
-  "docs": "Follow https://supabase.com/library/docs/tanstack/headless-app for setup. Merge `supabase/config.toml` with existing project settings. Open `/agents` to connect your agent and approve access, then try the example task tools.\n\nYou'll need to set the following environment variables in your project: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.",
+  "docs": "Follow https://library.openstead.tech/library/docs/tanstack/headless-app for setup. Merge `supabase/config.toml` with existing project settings. Open `/agents` to connect your agent and approve access, then try the example task tools.\n\nYou'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
   "type": "registry:block"
 }

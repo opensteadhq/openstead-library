@@ -32,17 +32,17 @@ const combine = (component: RegistryItem) => {
     return registryItemAppend(
       {
         ...component,
-        name: `${component.name}-${client.name.replace('supabase-client-', '')}`,
+        name: `${component.name}-${client.name.replace('openstead-client-', '')}`,
       },
       [client]
     )
   })
 }
 
-const nextjsClient = clients.find((client) => client.name === 'supabase-client-nextjs')
-const reactClient = clients.find((client) => client.name === 'supabase-client-react')
-const tanstackClient = clients.find((client) => client.name === 'supabase-client-tanstack')
-const reactRouterClient = clients.find((client) => client.name === 'supabase-client-react-router')
+const nextjsClient = clients.find((client) => client.name === 'openstead-client-nextjs')
+const reactClient = clients.find((client) => client.name === 'openstead-client-react')
+const tanstackClient = clients.find((client) => client.name === 'openstead-client-tanstack')
+const reactRouterClient = clients.find((client) => client.name === 'openstead-client-react-router')
 
 // Reuse the MCP runtime at build time so installing the headless app writes
 // exactly one tool entrypoint, already wired to its example tools.

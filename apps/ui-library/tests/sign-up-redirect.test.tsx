@@ -32,10 +32,10 @@ vi.mock('@tanstack/react-start', () => ({
 vi.mock('@tanstack/react-start/server', () => ({
   getRequest: () => new Request('https://app.example.com/auth/confirm'),
 }))
-vi.mock('@/registry/default/clients/tanstack/lib/supabase/client', () => ({
+vi.mock('@/registry/default/clients/tanstack/lib/openstead/client', () => ({
   createClient: () => ({ auth: { signUp } }),
 }))
-vi.mock('@/registry/default/clients/tanstack/lib/supabase/server', () => ({
+vi.mock('@/registry/default/clients/tanstack/lib/openstead/server', () => ({
   createClient: () => ({ auth: { verifyOtp } }),
 }))
 

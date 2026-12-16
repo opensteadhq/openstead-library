@@ -15,17 +15,17 @@ describe('serializeJsonLd', () => {
 describe('techArticleSchema', () => {
   it('ties the article to its canonical URL', () => {
     const schema = techArticleSchema({
-      url: 'https://supabase.com/library/docs/nextjs/dropzone',
+      url: 'https://library.openstead.tech/library/docs/nextjs/dropzone',
       headline: 'Dropzone (File Upload)',
       description: 'Drag-and-drop uploads.',
     })
     expect(schema).toMatchObject({
       '@type': 'TechArticle',
-      '@id': 'https://supabase.com/library/docs/nextjs/dropzone#page',
-      url: 'https://supabase.com/library/docs/nextjs/dropzone',
+      '@id': 'https://library.openstead.tech/library/docs/nextjs/dropzone#page',
+      url: 'https://library.openstead.tech/library/docs/nextjs/dropzone',
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': 'https://supabase.com/library/docs/nextjs/dropzone',
+        '@id': 'https://library.openstead.tech/library/docs/nextjs/dropzone',
       },
       headline: 'Dropzone (File Upload)',
       description: 'Drag-and-drop uploads.',
@@ -33,7 +33,7 @@ describe('techArticleSchema', () => {
   })
 
   it('omits the description when none is given', () => {
-    const schema = techArticleSchema({ url: 'https://supabase.com/library/docs/x', headline: 'X' })
+    const schema = techArticleSchema({ url: 'https://library.openstead.tech/library/docs/x', headline: 'X' })
     expect(schema.description).toBeUndefined()
   })
 })
@@ -41,21 +41,21 @@ describe('techArticleSchema', () => {
 describe('breadcrumbListSchema', () => {
   it('numbers items from the root down', () => {
     const schema = breadcrumbListSchema([
-      { name: 'Supabase Library', url: 'https://supabase.com/library' },
-      { name: 'Dropzone', url: 'https://supabase.com/library/docs/nextjs/dropzone' },
+      { name: 'Openstead Library', url: 'https://library.openstead.tech/library' },
+      { name: 'Dropzone', url: 'https://library.openstead.tech/library/docs/nextjs/dropzone' },
     ])
     expect(schema.itemListElement).toEqual([
       {
         '@type': 'ListItem',
         position: 1,
-        name: 'Supabase Library',
-        item: 'https://supabase.com/library',
+        name: 'Openstead Library',
+        item: 'https://library.openstead.tech/library',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Dropzone',
-        item: 'https://supabase.com/library/docs/nextjs/dropzone',
+        item: 'https://library.openstead.tech/library/docs/nextjs/dropzone',
       },
     ])
   })

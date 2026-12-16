@@ -1,8 +1,8 @@
-import { REALTIME_SUBSCRIBE_STATES, type RealtimeChannel } from '@supabase/supabase-js'
+import { REALTIME_SUBSCRIBE_STATES, type RealtimeChannel } from '@openstead/client'
 import { onMounted, onUnmounted, reactive, ref } from 'vue'
 
 // @ts-ignore
-import { createClient } from '@/lib/supabase/client'
+import { createClient } from '@/lib/openstead/client'
 
 /**
  * Throttle a callback to a certain delay.

@@ -1,6 +1,6 @@
 import { defineEventHandler, getQuery, getRequestURL, sendRedirect } from 'h3'
 
-import { createSupabaseServerClient } from '@/registry/default/clients/nuxtjs/server/supabase/client'
+import { createSupabaseServerClient } from '@/registry/default/clients/nuxtjs/server/openstead/client'
 
 export default defineEventHandler(async (event) => {
   const url = getRequestURL(event) // URL object of the current request

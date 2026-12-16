@@ -8,9 +8,9 @@
     "card",
     "input",
     "label",
-    "https://supabase.com/library/r/safe-next-path.json"
+    "https://library.openstead.tech/library/r/safe-next-path.json"
   ],
-  "dependencies": ["@supabase/ssr@latest"],
+  "dependencies": ["@openstead/ssr@latest"],
   "files": [
     {
       "path": "registry/default/blocks/password-based-auth-tanstack/routes/login.tsx",
@@ -74,7 +74,7 @@
       "type": "registry:component"
     },
     {
-      "path": "registry/default/blocks/password-based-auth-tanstack/lib/supabase/fetch-user-server-fn.ts",
+      "path": "registry/default/blocks/password-based-auth-tanstack/lib/openstead/fetch-user-server-fn.ts",
       "type": "registry:lib"
     }
   ]

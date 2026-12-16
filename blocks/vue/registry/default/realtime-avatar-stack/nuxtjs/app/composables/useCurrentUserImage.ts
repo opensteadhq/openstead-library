@@ -1,6 +1,6 @@
 import { ref, onMounted } from 'vue'
 // @ts-ignore
-import { createClient } from '@/lib/supabase/client'
+import { createClient } from '@/lib/openstead/client'
 
 export function useCurrentUserImage() {
   const image = ref<string | null>(null)

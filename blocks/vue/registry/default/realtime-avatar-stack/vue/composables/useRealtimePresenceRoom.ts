@@ -1,10 +1,10 @@
 import { ref, watch, onUnmounted } from 'vue'
-import { REALTIME_SUBSCRIBE_STATES } from '@supabase/supabase-js'
+import { REALTIME_SUBSCRIBE_STATES } from '@openstead/client'
 
 import { useCurrentUserImage } from './useCurrentUserImage'
 import { useCurrentUserName } from './useCurrentUserName'
 // @ts-ignore
-import { createClient } from '@/lib/supabase/client'
+import { createClient } from '@/lib/openstead/client'
 
 const supabase = createClient()
 

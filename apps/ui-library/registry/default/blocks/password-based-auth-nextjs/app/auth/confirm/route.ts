@@ -1,8 +1,8 @@
-import { type EmailOtpType } from '@supabase/supabase-js'
+import { type EmailOtpType } from '@openstead/client'
 import { redirect } from 'next/navigation'
 import { type NextRequest } from 'next/server'
 
-import { createClient } from '@/registry/default/clients/nextjs/lib/supabase/server'
+import { createClient } from '@/registry/default/clients/nextjs/lib/openstead/server'
 
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url)

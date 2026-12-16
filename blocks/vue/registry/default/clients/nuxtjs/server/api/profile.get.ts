@@ -1,6 +1,6 @@
 import { createError, defineEventHandler } from 'h3'
 
-import { createSupabaseServerClient } from '../supabase/client'
+import { createSupabaseServerClient } from '../openstead/client'
 
 export default defineEventHandler(async (event) => {
   // Create Supabase SSR client

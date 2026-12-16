@@ -8,7 +8,7 @@
     "card",
     "input",
     "label",
-    "https://supabase.com/library/r/safe-next-path.json"
+    "https://library.openstead.tech/library/r/safe-next-path.json"
   ],
   "files": [
     {
@@ -28,5 +28,5 @@
       "type": "registry:component"
     }
   ],
-  "dependencies": ["@supabase/supabase-js@latest"]
+  "dependencies": ["@openstead/client@latest"]
 }

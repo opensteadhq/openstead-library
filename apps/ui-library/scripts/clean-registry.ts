@@ -40,8 +40,8 @@ function processJsonFile(filePath: string) {
     for (const [suffix, clientDir] of Object.entries(variantClientMap)) {
       if (baseName.endsWith(`-${suffix}`)) {
         stringified = stringified.replaceAll(
-          '@/registry/default/clients/nextjs/lib/supabase/client',
-          `@/registry/default/clients/${clientDir}/lib/supabase/client`
+          '@/registry/default/clients/nextjs/lib/openstead/client',
+          `@/registry/default/clients/${clientDir}/lib/openstead/client`
         )
         break
       }

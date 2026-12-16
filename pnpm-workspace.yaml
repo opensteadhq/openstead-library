@@ -96,6 +96,7 @@ allowBuilds:
 minimumReleaseAge: 4320
 
 minimumReleaseAgeExclude:
+  - '@openstead/*'
   - '@ai-sdk/*'
   - '@supabase/*'
   - '@supabase-labs/*'

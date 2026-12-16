@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from "vue"
 import { useRouter } from "vue-router"
-import { createClient } from "@/lib/supabase/client"
+import { createClient } from "@/lib/openstead/client"
 
 const router = useRouter()
 const supabase = createClient()

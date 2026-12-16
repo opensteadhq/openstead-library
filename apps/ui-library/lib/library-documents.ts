@@ -40,13 +40,13 @@ export function toAgentHref(
 ): string {
   if (!href || href.startsWith('#') || href.startsWith('//')) return href
   const isRelative = !/^[a-z][a-z\d+.-]*:/i.test(href)
-  if (!isRelative && !href.startsWith('https://supabase.com/library/docs/')) return href
+  if (!isRelative && !href.startsWith('https://library.openstead.tech/library/docs/')) return href
   if (isRelative && !href.startsWith('/') && !documentBasePath) return href
 
   // documentBasePath is the source-relative path (e.g. "foo/index"), not the
   // flattened doc slug ("foo") — that keeps relative links from foo/index.mdx
   // resolving inside foo/, instead of jumping to foo's parent directory.
-  const url = new URL(href, `https://supabase.com/library/docs/${documentBasePath ?? ''}`)
+  const url = new URL(href, `https://library.openstead.tech/library/docs/${documentBasePath ?? ''}`)
   if (url.pathname.startsWith('/library/docs/')) {
     const slug = url.pathname.slice('/library/docs/'.length).replace(/\.md$/, '')
     if (documentSlugs && !documentSlugs.has(slug)) {

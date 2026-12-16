@@ -1,6 +1,6 @@
 'use client'
 
-import { REALTIME_SUBSCRIBE_STATES } from '@supabase/supabase-js'
+import { REALTIME_SUBSCRIBE_STATES } from '@openstead/client'
 import { useUser } from 'common'
 import { useEffect, useMemo, useState } from 'react'
 import { Label, Switch } from 'ui'
@@ -8,7 +8,7 @@ import { Label, Switch } from 'ui'
 import { getRandomUser } from './utils'
 import { AvatarStack } from '@/registry/default/blocks/realtime-avatar-stack/components/avatar-stack'
 import { RealtimeUser } from '@/registry/default/blocks/realtime-avatar-stack/hooks/use-realtime-presence-room'
-import { createClient } from '@/registry/default/clients/nextjs/lib/supabase/client'
+import { createClient } from '@/registry/default/clients/nextjs/lib/openstead/client'
 
 const supabase = createClient()
 const roomName = 'realtime-avatar-stack-demo'
@@ -105,7 +105,7 @@ const RealtimeAvatarStackDemo = () => {
           <a
             target="_blank"
             rel="noopener noreferrer"
-            href="https://supabase.com/dashboard/sign-in"
+            href="https://openstead-studio.onrender.com"
             className="text-foreground underline decoration-1 decoration-foreground-muted underline-offset-4 transition-colors hover:decoration-primary hover:decoration-2"
           >
             Dashboard

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue"
-import { createClient } from "@/lib/supabase/client"
+import { createClient } from "@/lib/openstead/client"
 import { cn } from "@/lib/utils"
 
 import { Button } from "@/components/ui/button"

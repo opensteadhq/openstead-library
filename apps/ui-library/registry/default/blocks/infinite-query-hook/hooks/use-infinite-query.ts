@@ -1,10 +1,10 @@
 'use client'
 
 import { PostgrestQueryBuilder, type PostgrestClientOptions } from '@supabase/postgrest-js'
-import { type SupabaseClient } from '@supabase/supabase-js'
+import { type SupabaseClient } from '@openstead/client'
 import { useEffect, useMemo, useRef, useSyncExternalStore } from 'react'
 
-import { createClient } from '@/registry/default/fixtures/lib/supabase/client'
+import { createClient } from '@/registry/default/fixtures/lib/openstead/client'
 
 const supabase = createClient()
 

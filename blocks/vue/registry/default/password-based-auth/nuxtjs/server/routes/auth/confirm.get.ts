@@ -1,7 +1,7 @@
-import type { EmailOtpType } from '@supabase/supabase-js'
+import type { EmailOtpType } from '@openstead/client'
 import { defineEventHandler, getQuery, sendRedirect } from 'h3'
 
-import { createSupabaseServerClient } from '@/registry/default/clients/nuxtjs/server/supabase/client'
+import { createSupabaseServerClient } from '@/registry/default/clients/nuxtjs/server/openstead/client'
 
 export default defineEventHandler(async (event) => {
   const query = getQuery(event)

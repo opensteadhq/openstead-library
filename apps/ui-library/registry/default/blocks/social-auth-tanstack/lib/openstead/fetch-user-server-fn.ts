@@ -1,7 +1,7 @@
-import type { Factor, User } from '@supabase/supabase-js'
+import type { Factor, User } from '@openstead/client'
 import { createServerFn } from '@tanstack/react-start'
 
-import { createClient } from '@/registry/default/clients/tanstack/lib/supabase/server'
+import { createClient } from '@/registry/default/clients/tanstack/lib/openstead/server'
 
 type SSRSafeUser = User & {
   factors: (Factor & { factor_type: 'phone' | 'totp' })[]

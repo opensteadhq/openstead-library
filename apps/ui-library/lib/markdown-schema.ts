@@ -63,7 +63,7 @@ function RegistryBlock({ props, options }: HandlerContext): string {
   }
 
   const sources = [itemName, ...definition.firstPartyDependencies].map(
-    (name) => `Full source: https://supabase.com/library/r/${name}.json`
+    (name) => `Full source: https://library.openstead.tech/library/r/${name}.json`
   )
   const scope = definition.firstPartyDependencies.length
     ? `Includes first-party dependencies: ${definition.firstPartyDependencies.join(', ')}.`
@@ -130,7 +130,7 @@ function TanstackDBGenerator(): string {
   return [
     'This block is generated from your project schema.',
     'Open the HTML page to log in and generate an install command:',
-    'https://supabase.com/library/docs/nextjs/tanstack-db',
+    'https://library.openstead.tech/library/docs/nextjs/tanstack-db',
   ].join('\n')
 }
 

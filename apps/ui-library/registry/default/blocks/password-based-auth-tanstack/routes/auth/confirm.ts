@@ -1,10 +1,10 @@
-import { type EmailOtpType } from '@supabase/supabase-js'
+import { type EmailOtpType } from '@openstead/client'
 import { createFileRoute, redirect } from '@tanstack/react-router'
 import { createServerFn } from '@tanstack/react-start'
 import { getRequest } from '@tanstack/react-start/server'
 
 import { safeNextPath } from '@/registry/default/blocks/safe-next-path/lib/safe-next-path'
-import { createClient } from '@/registry/default/clients/tanstack/lib/supabase/server'
+import { createClient } from '@/registry/default/clients/tanstack/lib/openstead/server'
 
 const confirmFn = createServerFn({ method: 'GET' })
   .validator((searchParams: unknown) => {

@@ -4,7 +4,7 @@ import { useState } from 'react'
 
 import { cn } from '@/lib/utils'
 import { safeNextPath } from '@/registry/default/blocks/safe-next-path/lib/safe-next-path'
-import { createClient } from '@/registry/default/clients/nextjs/lib/supabase/client'
+import { createClient } from '@/registry/default/clients/nextjs/lib/openstead/client'
 import { Button } from '@/registry/default/components/ui/button'
 import {
   Card,

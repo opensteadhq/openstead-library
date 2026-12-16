@@ -14,7 +14,7 @@ const LOCAL_STORAGE_KEY = 'package-manager-tanstack-db'
 
 const getBaseUrl = () => {
   if (process.env.NEXT_PUBLIC_VERCEL_TARGET_ENV === 'production') {
-    return 'https://supabase.com/library'
+    return 'https://library.openstead.tech/library'
   } else if (process.env.NEXT_PUBLIC_VERCEL_TARGET_ENV === 'preview') {
     return `https://${process.env.NEXT_PUBLIC_VERCEL_BRANCH_URL}`
   } else {

@@ -10,8 +10,8 @@ import {
   parseLibraryDocument,
 } from '../lib/library-documents'
 
-const DOCS_BASE_URL = 'https://supabase.com/library/docs'
-const LIBRARY_BASE_URL = 'https://supabase.com/library'
+const DOCS_BASE_URL = 'https://library.openstead.tech/library/docs'
+const LIBRARY_BASE_URL = 'https://library.openstead.tech/library'
 
 interface DocMeta {
   title: string
@@ -42,13 +42,13 @@ export function buildLlmsTxt(docs: DocMeta[], generatedAt = new Date()): string 
       .join('\n')
   })
 
-  return `# Supabase Library
+  return `# Openstead Library
 Last updated: ${generatedAt.toISOString()}
 
 ## Overview
-Library of components for your project. The components integrate with Supabase and are shadcn compatible. Each docs page is also available as markdown for agents (append .md to the URL).
+Library of components for your project. The components integrate with Openstead and are shadcn compatible. Each docs page is also available as markdown for agents (append .md to the URL).
 
-Block catalog: https://supabase.com/library/index.md
+Block catalog: https://library.openstead.tech/library/index.md
 
 ## Docs
 ${entries.join('\n')}
@@ -78,7 +78,7 @@ export function buildIndexMarkdown(generatedAt = new Date()): string {
     })
     .filter(Boolean)
 
-  return `# Supabase Library
+  return `# Openstead Library
 Last updated: ${generatedAt.toISOString()}
 
 ## Overview

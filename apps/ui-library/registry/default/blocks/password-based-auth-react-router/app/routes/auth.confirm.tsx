@@ -1,7 +1,7 @@
-import { type EmailOtpType } from '@supabase/supabase-js'
+import { type EmailOtpType } from '@openstead/client'
 import { redirect, type LoaderFunctionArgs } from 'react-router'
 
-import { createClient } from '@/registry/default/clients/react-router/lib/supabase/server'
+import { createClient } from '@/registry/default/clients/react-router/lib/openstead/server'
 
 export async function loader({ request }: LoaderFunctionArgs) {
   const requestUrl = new URL(request.url)

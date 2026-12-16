@@ -1,7 +1,7 @@
 import { useState } from 'react'
 
 import { cn } from '@/lib/utils'
-import { createClient } from '@/registry/default/clients/react/lib/supabase/client'
+import { createClient } from '@/registry/default/clients/react/lib/openstead/client'
 import { Button } from '@/registry/default/components/ui/button'
 import {
   Card,
@@ -26,7 +26,7 @@ export function ForgotPasswordForm({ className, ...props }: React.ComponentProps
     setError(null)
 
     try {
-      // The url which will be included in the email. This URL needs to be configured in your redirect URLs in the Supabase dashboard at https://supabase.com/dashboard/project/_/auth/url-configuration
+      // The url which will be included in the email. This URL needs to be configured in your redirect URLs in the Openstead Studio at Openstead Studio Auth URL settings
       const { error } = await supabase.auth.resetPasswordForEmail(email, {
         redirectTo: 'http://localhost:3000/update-password',
       })

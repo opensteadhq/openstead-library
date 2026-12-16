@@ -14,7 +14,7 @@ describe('index markdown', () => {
 
     for (const block of libraryBlocks) {
       assert.ok(
-        markdown.includes(`[${block.title}](https://supabase.com/library${block.href}.md)`),
+        markdown.includes(`[${block.title}](https://library.openstead.tech/library${block.href}.md)`),
         `${block.slug} needs a markdown link`
       )
       assert.ok(markdown.includes(block.description), `${block.slug} needs its description`)
@@ -30,7 +30,7 @@ describe('index markdown', () => {
   })
 
   it('links the getting started guides and the full page index', () => {
-    assert.ok(markdown.includes('https://supabase.com/library/docs/getting-started/quickstart.md'))
-    assert.ok(markdown.includes('https://supabase.com/library/llms.txt'))
+    assert.ok(markdown.includes('https://library.openstead.tech/library/docs/getting-started/quickstart.md'))
+    assert.ok(markdown.includes('https://library.openstead.tech/library/llms.txt'))
   })
 })

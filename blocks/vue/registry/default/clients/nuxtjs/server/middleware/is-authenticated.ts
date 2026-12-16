@@ -1,7 +1,7 @@
 import type { H3Event } from 'h3'
 import { defineNuxtRouteMiddleware, navigateTo, useRequestEvent } from 'nuxt/app'
 
-import { createSupabaseServerClient } from '../supabase/client'
+import { createSupabaseServerClient } from '../openstead/client'
 
 export default defineNuxtRouteMiddleware(async (to) => {
   // Nuxt's Nitro server provides an h3 `H3Event` here

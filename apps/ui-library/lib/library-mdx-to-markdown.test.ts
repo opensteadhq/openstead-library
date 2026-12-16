@@ -27,7 +27,7 @@ description: Auth block
 `)
 
     expect(output).toMatch(
-      /```bash\nnpx shadcn@latest add @supabase\/password-based-auth-nextjs\n```/
+      /```bash\nnpx shadcn@latest add https:\/\/library\.openstead\.tech\/library\/r\/password-based-auth-nextjs.json\n```/
     )
   })
 
@@ -41,7 +41,7 @@ description: Vue dropzone
 `)
 
     expect(output).toMatch(
-      /npx shadcn-vue@latest add https:\/\/supabase\.com\/library\/r\/dropzone-vue.json/
+      /npx shadcn-vue@latest add https:\/\/library\.openstead\.tech\/library\/r\/dropzone-vue.json/
     )
   })
 
@@ -75,7 +75,7 @@ description: Client
 See the [React client](/library/docs/react/client).
 `)
 
-    expect(output).toMatch(/https:\/\/supabase\.com\/library\/docs\/react\/client\.md/)
+    expect(output).toMatch(/https:\/\/library\.openstead\.tech\/library\/docs\/react\/client\.md/)
   })
 
   it('resolves a relative link from an index document within its own directory', () => {
@@ -90,7 +90,7 @@ See the [child page](./child).
       { documentSlugs: new Set(['foo', 'foo/child']), documentBasePath: 'foo/index' }
     )
 
-    expect(output).toMatch(/https:\/\/supabase\.com\/library\/docs\/foo\/child\.md/)
+    expect(output).toMatch(/https:\/\/library\.openstead\.tech\/library\/docs\/foo\/child\.md/)
   })
 
   it('rewrites documentation links nested inside components', () => {
@@ -105,7 +105,7 @@ See the [React client](/library/docs/react/client) before installing.
 `)
 
     expect(output).toMatch(
-      /Note: See the \[React client\]\(https:\/\/supabase\.com\/library\/docs\/react\/client\.md\) before installing\./
+      /Note: See the \[React client\]\(https:\/\/library\.openstead\.tech\/library\/docs\/react\/client\.md\) before installing\./
     )
   })
 })

@@ -26,5 +26,5 @@
       "target": "app/composables/useRealtimeChat.ts"
     }
   ],
-  "dependencies": ["@supabase/supabase-js@latest", "lucide-vue-next@latest"]
+  "dependencies": ["@openstead/client@latest", "lucide-vue-next@latest"]
 }

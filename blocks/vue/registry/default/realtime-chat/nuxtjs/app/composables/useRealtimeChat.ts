@@ -1,7 +1,7 @@
 import { onUnmounted, ref, watch } from 'vue'
 
 // @ts-ignore
-import { createClient } from '@/lib/supabase/client'
+import { createClient } from '@/lib/openstead/client'
 
 interface UseRealtimeChatProps {
   roomName: string

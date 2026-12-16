@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "openstead-client-vue",
+  "title": "Supabase Client for Vue",
+  "description": "",
+  "dependencies": [
+    "@openstead/client@latest"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "lib/openstead/client.ts",
+      "content": "/// <reference types=\"vite/types/importMeta.d.ts\" />\nimport { createClient as createSupabaseClient } from '@openstead/client'\n\nexport function createClient() {\n  return createSupabaseClient(\n    import.meta.env.VITE_OPENSTEAD_URL!,\n    import.meta.env.VITE_OPENSTEAD_PUBLISHABLE_KEY!\n  )\n}\n",
+      "type": "registry:lib"
+    }
+  ],
+  "envVars": {
+    "VITE_OPENSTEAD_URL": "",
+    "VITE_OPENSTEAD_PUBLISHABLE_KEY": ""
+  },
+  "docs": "You'll need to set the following environment variables in your project: `VITE_OPENSTEAD_URL` and `VITE_OPENSTEAD_PUBLISHABLE_KEY`.",
+  "type": "registry:lib"
+}

@@ -44,16 +44,16 @@ supabase start
 Fill in `.env` with the local API URL and publishable key printed by the CLI:
 
 ```env
-SUPABASE_URL=your-local-api-url
-SUPABASE_PUBLISHABLE_KEY=your-publishable-key
+OPENSTEAD_URL=your-local-api-url
+OPENSTEAD_PUBLISHABLE_KEY=your-publishable-key
 ```
 
 Update the initialization in `lib/main.dart` to read the same variable name as `.env.example`:
 
 ```dart
 await Supabase.initialize(
-  url: dotenv.env['SUPABASE_URL']!,
-  anonKey: dotenv.env['SUPABASE_PUBLISHABLE_KEY']!,
+  url: dotenv.env['OPENSTEAD_URL']!,
+  anonKey: dotenv.env['OPENSTEAD_PUBLISHABLE_KEY']!,
 );
 ```
 

@@ -25,7 +25,7 @@ cd my-chat
 cp .env.example .env
 ```
 
-This community template uses Next.js 13, AI SDK 2, and Supabase Auth Helpers, which have been replaced by `@supabase/ssr` (see the [migration guide](https://supabase.com/docs/guides/auth/server-side/migrating-to-ssr-from-auth-helpers)). Review its [dependency versions](https://github.com/supabase-community/vercel-ai-chatbot/blob/main/package.json) and plan upgrades before deployment. For a new authentication foundation using `@supabase/ssr`, start with the [Next.js starter](/library/docs/starters/nextjs-starter).
+This community template uses Next.js 13, AI SDK 2, and Supabase Auth Helpers, which have been replaced by `@openstead/ssr` (see the [migration guide](https://supabase.com/docs/guides/auth/server-side/migrating-to-ssr-from-auth-helpers)). Review its [dependency versions](https://github.com/supabase-community/vercel-ai-chatbot/blob/main/package.json) and plan upgrades before deployment. For a new authentication foundation using `@openstead/ssr`, start with the [Next.js starter](/library/docs/starters/nextjs-starter).
 
 ## Start Supabase
 
@@ -38,7 +38,7 @@ supabase start
 The template includes [database migrations](https://supabase.com/docs/guides/local-development/database-migrations) for chat history. Use the project URL and `anon` key printed by the CLI in `.env`:
 
 ```env
-NEXT_PUBLIC_SUPABASE_URL=your-local-api-url
+NEXT_PUBLIC_OPENSTEAD_URL=your-local-api-url
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your-local-anon-key
 OPENAI_API_KEY=your-model-provider-api-key
 NEXT_PUBLIC_AUTH_GITHUB=false

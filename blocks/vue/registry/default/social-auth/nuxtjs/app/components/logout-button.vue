@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue"
-import { createClient } from "@/lib/supabase/client"
+import { createClient } from "@/lib/openstead/client"
 import { useRouter } from "vue-router"
 import { Button } from "@/components/ui/button.vue"
 
