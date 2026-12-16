@@ -7,12 +7,12 @@ afterEach(() => {
 })
 
 describe('registry install commands', () => {
-  it('uses the React namespace in production for each package manager', () => {
+  it('uses the Openstead registry in production for each package manager', () => {
     expect(getInstallCommands('dropzone-react', { production: true })).toEqual({
-      npm: 'npx shadcn@latest add @supabase/dropzone-react',
-      pnpm: 'pnpm dlx shadcn@latest add @supabase/dropzone-react',
-      yarn: 'yarn dlx shadcn@latest add @supabase/dropzone-react',
-      bun: 'bunx --bun shadcn@latest add @supabase/dropzone-react',
+      npm: 'npx shadcn@latest add https://library.openstead.tech/library/r/dropzone-react.json',
+      pnpm: 'pnpm dlx shadcn@latest add https://library.openstead.tech/library/r/dropzone-react.json',
+      yarn: 'yarn dlx shadcn@latest add https://library.openstead.tech/library/r/dropzone-react.json',
+      bun: 'bunx --bun shadcn@latest add https://library.openstead.tech/library/r/dropzone-react.json',
     })
   })
 
@@ -20,7 +20,7 @@ describe('registry install commands', () => {
     for (const name of ['dropzone-vue', 'dropzone-nuxtjs', 'infinite-query-composable']) {
       const commands = getInstallCommands(name, { framework: 'vue', production: true })
       expect(commands.npm).toBe(
-        `npx shadcn-vue@latest add https://supabase.com/library/r/${name}.json`
+        `npx shadcn-vue@latest add https://library.openstead.tech/library/r/${name}.json`
       )
       expect(
         Object.values(commands).every((command) =>
@@ -34,7 +34,7 @@ describe('registry install commands', () => {
   it('does not guess the CLI from a registry name', () => {
     expect(
       getInstallCommands('vue-named-react-component', { framework: 'react', production: true }).npm
-    ).toBe('npx shadcn@latest add @supabase/vue-named-react-component')
+    ).toBe('npx shadcn@latest add https://library.openstead.tech/library/r/vue-named-react-component.json')
   })
 
   it('uses the configured preview hostname and base path for either CLI', () => {

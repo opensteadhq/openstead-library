@@ -23,8 +23,8 @@ export function CopyDocPrompt({ title, markdownPath, intent }: CopyDocPromptProp
     const url = new URL(markdownPath, window.location.origin).href
     const task =
       intent === 'create-app'
-        ? `Help me create a new application using ${title} from Supabase Library. Inspect my workspace and create the app in a suitable directory.`
-        : `Help me add ${title} from Supabase Library to my existing project. Inspect my project structure and reuse any Supabase client setup that is already in place.`
+        ? `Help me create a new application using ${title} from Openstead Library. Inspect my workspace and create the app in a suitable directory.`
+        : `Help me add ${title} from Openstead Library to my existing project. Inspect my project structure and reuse any Supabase client setup that is already in place.`
     const prompt = [
       task,
       `Read ${url} for the complete guide before making changes.`,

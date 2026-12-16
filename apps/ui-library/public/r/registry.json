@@ -1,7 +1,7 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry.json",
-  "name": "Supabase Library",
-  "homepage": "https://supabase.com/library",
+  "name": "Openstead Library",
+  "homepage": "https://library.openstead.tech/library",
   "items": [
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",

@@ -11,7 +11,7 @@ export default function TanStackBeta() {
             <TriangleAlert />
             Heads up: TanStack Start is in beta.
           </div>
-          We&apos;re excited to support TanStack Start in Supabase Library! But since it&apos;s
+          We&apos;re excited to support TanStack Start in Openstead Library! But since it&apos;s
           still in beta, things may change quickly — expect breaking changes and some rough edges.
           We&apos;ll do our best to keep up and make integration with Supabase as smooth as
           possible. If you run into issues, have a look at the TanStack docs.

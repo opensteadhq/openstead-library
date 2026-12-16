@@ -99,7 +99,7 @@ export default async function DocPage(props: DocPageProps) {
   // The library has no section index pages, so the trail is the home page and this doc.
   const breadcrumbJsonLd = serializeJsonLd(
     breadcrumbListSchema([
-      { name: 'Supabase Library', url: libraryUrl('') },
+      { name: 'Openstead Library', url: libraryUrl('') },
       { name: doc.title, url },
     ])
   )

@@ -31,7 +31,7 @@ function markdownNotFound(slug: string[]) {
 
 The page \`/library/docs/${pagePath}.md\` does not exist.
 
-See also: [Supabase Library](https://supabase.com/library/llms.txt)
+See also: [Openstead Library](https://library.openstead.tech/llms.txt)
 `
   return new NextResponse(markdown, {
     status: 404,

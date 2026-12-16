@@ -16,7 +16,7 @@ export async function GET() {
     })
   } catch {
     return new NextResponse(
-      `# Supabase Library\n\nThe block catalog is unavailable.\n\nSee also: [Supabase Library](https://supabase.com/library/llms.txt)\n`,
+      `# Openstead Library\n\nThe block catalog is unavailable.\n\nSee also: [Openstead Library](https://library.openstead.tech/llms.txt)\n`,
       {
         status: 404,
         headers: { 'Content-Type': 'text/markdown; charset=utf-8', 'Cache-Control': 'no-store' },

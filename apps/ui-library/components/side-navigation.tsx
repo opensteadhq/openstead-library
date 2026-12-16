@@ -15,7 +15,7 @@ export function SideNavigation() {
   return (
     <nav aria-label="Library navigation" className="flex min-w-0 flex-col p-5">
       <Link href="/" onClick={() => setOpen(false)} className="mb-8 pr-6 text-sm font-medium">
-        Supabase Library
+        Openstead Library
       </Link>
       <div className="mb-6 space-y-0.5">
         <p className="mb-2 px-3 text-xs text-foreground-lighter">Getting started</p>

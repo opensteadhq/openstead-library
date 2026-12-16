@@ -7,8 +7,8 @@ import { platform } from './platform'
 import { examples } from '@/registry/examples'
 
 export const registry = {
-  name: 'Supabase Library',
-  homepage: 'https://supabase.com/library',
+  name: 'Openstead Library',
+  homepage: 'https://library.openstead.tech/library',
   items: [
     ...blocks,
     ...clients,

@@ -1,6 +1,8 @@
-# Supabase Library
+# Openstead Library
 
-The library is the documentation and shadcn registry app for Supabase blocks and starter apps. Its workspace package name is `library`.
+This is a fork of Supabase's Library app. Its original blocks still use Supabase SDKs and project credentials. Verify each block against Openstead before advertising it as an Openstead integration.
+
+The library is the documentation and shadcn registry app for blocks and starter apps. Its workspace package name is `library`.
 
 ## Development and checks
 

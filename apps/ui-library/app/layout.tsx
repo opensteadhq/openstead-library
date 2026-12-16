@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     type: 'article',
     authors: 'Openstead',
     url: libraryUrl(''),
-    images: `${BASE_PATH}/img/supabase-og-image.png`,
+    images: `${BASE_PATH}/openstead-mark.svg`,
     publishedTime: new Date().toISOString(),
     modifiedTime: new Date().toISOString(),
   },
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@openstead',
     creator: '@openstead',
-    images: `${BASE_PATH}/img/supabase-og-image.png`,
+    images: `${BASE_PATH}/openstead-mark.svg`,
   },
 }
 

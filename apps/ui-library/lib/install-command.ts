@@ -3,8 +3,7 @@ export type ShadcnFramework = 'react' | 'vue'
 
 function getRegistrySpecifier(name: string, framework: ShadcnFramework, env?: string): string {
   if (env === 'production') {
-    // The Supabase namespace is registered with shadcn, but not shadcn-vue.
-    return framework === 'vue' ? `https://supabase.com/library/r/${name}.json` : `@supabase/${name}`
+    return `https://library.openstead.tech/library/r/${name}.json`
   }
   const origin =
     env === 'preview'
